@@ -1,0 +1,12 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor e ferramentas locais
+.vscode/
+.netlify/
+
+# Dependências e arquivos temporários
+node_modules/
+*.log

@@ -1,0 +1,2677 @@
+[
+  {
+    "id": "eco-cleaner-1-l",
+    "nome": "Eco Cleaner",
+    "sub": "Limpador universal",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 49.9,
+    "descricao": "Eco Cleaner: Limpador universal biodegradável de alta performance com ação desengraxante, limpeza de sujeiras pesadas em diversos tipos de superfícies, ideal para uso em veículos encerados, selados, vitrificados, com PPF ou plotagem. Produto 2 em 1, podendo ser utilizado tanto na pré-lavagem quanto na lavagem completa.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-02.webp",
+      "img/produtos/02-eco-cleaner-1-l.webp"
+    ],
+    "video": "",
+    "destaque": true,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-02.webp"
+  },
+  {
+    "id": "spray-shield-500-ml",
+    "nome": "Spray Shield",
+    "sub": "Protetor de plásticos",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 99.9,
+    "descricao": "Spray Shield: Produto desenvolvido para devolver a intensidade da cor a plásticos, borrachas e vinis. Possui alto rendimento e proteção de até 6 meses. Sua formulação à base de água e SiO2 suporta altas temperaturas e lhe torna uma grande solução para proteção dos plásticos internos do veículo, deixando o painel livre de oleosidade e com alta repelência à água e sujeira. Seu revestimento protege de raios UV e não permite a degradação do material.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-03.webp",
+      "img/produtos/03-spray-shield-sio2-500ml.webp"
+    ],
+    "video": "",
+    "destaque": true,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-03.webp"
+  },
+  {
+    "id": "fast-grafeno-500-ml",
+    "nome": "Fast Grafeno",
+    "sub": "Selante hidro-reativo",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 69.9,
+    "descricao": "O que é: É um selante de grafeno hidro-reativo, com óxido de grafeno (rGO), SiO₂ e titânio coloidal. A proposta é formar uma película de proteção com brilho, toque liso e alta hidrorrepelência. Principais características\n- Proteção declarada de até 12 meses\n- Proteção contra UV, contaminantes e oxidação\n- Forte efeito hidrofóbico\n- Aumento de brilho e toque mais liso\n- Pode ser aplicado em pintura, verniz fosco, envelopamento, vidros, plásticos, borrachas, rodas, metais e cromados\n- Pode ser aplicado com a superfície seca ou molhada\n- Embalagem de 500 ml",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-23.webp",
+      "img/produtos/23-fast-grafeno.webp"
+    ],
+    "video": "",
+    "destaque": true,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-23.webp"
+  },
+  {
+    "id": "eco-cleaner-5-l",
+    "nome": "Eco Cleaner",
+    "sub": "Limpador universal",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "5 L",
+    "preco": 95.9,
+    "descricao": "Eco Cleaner: Limpador universal biodegradável de alta performance com ação desengraxante, limpeza de sujeiras pesadas em diversos tipos de superfícies, ideal para uso em veículos encerados, selados, vitrificados, com PPF ou plotagem. Produto 2 em 1, podendo ser utilizado tanto na pré-lavagem quanto na lavagem completa.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-01.webp",
+      "img/produtos/01-eco-cleaner-5-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-01.webp"
+  },
+  {
+    "id": "spray-gloss-500-ml",
+    "nome": "Spray Gloss",
+    "sub": "Proteção e brilho",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 79.9,
+    "descricao": "Spray Gloss: Sua formulação única à base de sílica promove proteção duradoura para todos os tipos de pinturas e cores e para manutenção de veículos que receberam ceras, selantes ou coats. Sua tecnologia proporciona alta hidro repelência e brilho, conservando o efeito lótus e toque aveludado. Também pode ser aplicado em faróis, lanternas, vidros, plásticos e vinil adesivo (plotados). Aplicar sempre com a superfície fria.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-04.webp",
+      "img/produtos/04-spray-gloss-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-04.webp"
+  },
+  {
+    "id": "blocker-500-ml",
+    "nome": "Blocker",
+    "sub": "Proteção instantânea",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 39.9,
+    "descricao": "Blocker: É um produto pronto para uso à base de nano partículas de sílica e carnaúba, com tecnologia de ativação com água pressurizada sem toque, oferece proteção instantânea, brilho, hidrorrepelência e toque aveludado em todos os tipos de superfícies, pinturas e cores.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-05.webp",
+      "img/produtos/05-blocker-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-05.webp"
+  },
+  {
+    "id": "dropper-500-ml",
+    "nome": "Dropper",
+    "sub": "Proteção com sílica",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 52.9,
+    "descricao": "Dropper: Sua formulação à base de nano partículas de sílica promove proteção duradoura e forma ligação cruzada em todos os tipos de superfícies, pinturas e cores. Ideal para proteção e manutenção de veículos que receberam ceras, selantes ou coatings.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-06.webp",
+      "img/produtos/06-dropper-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-06.webp"
+  },
+  {
+    "id": "detail-finish-500-ml",
+    "nome": "Detail Finish",
+    "sub": "Cera rápida de carnaúba",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 29.9,
+    "descricao": "Detail Finish: É uma cera rápida à base de carnaúba de fácil aplicação que promove brilho, toque aveludado e proteção por até 20 dias. Pode ser utilizada em qualquer situação que está a pintura, inclusive repintura, pois deixa os poros transpirarem. Remove os resíduos do pó de polidor, dando brilho e toque aveludado surpreendente.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-07.webp",
+      "img/produtos/07-detail-finish-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-07.webp"
+  },
+  {
+    "id": "sm-condicionador-de-pneus-1-l",
+    "nome": "SM Condicionador de Pneus",
+    "sub": "Brilho instantâneo",
+    "categoria": "Pneus",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 119.9,
+    "descricao": "SM: É um produto de alto rendimento formulado especialmente à base de polímeros sintéticos com emulsões aromatizadas. Dá brilho instantâneo deixando um aroma suave, protegendo as superfícies contra futuros ressecamentos e perda de coloração de até 20 dias. Proporcionando repelência a líquidos e sujeiras. Usos recomendados e benefícios:? Condicionador de pneus e plásticos externos\n- Resistente à água e sujeira, Proteção de até 20 dias;utilizando uma espuma ou pincel. A superfície deve estar fria e sem a incidência solar. Diluição, Pronto para uso.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/clean-08.webp",
+      "img/produtos/08-sm-condicionador-de-pneus-1-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-08.webp"
+  },
+  {
+    "id": "sm-condicionador-de-pneus-500-ml",
+    "nome": "SM Condicionador de Pneus",
+    "sub": "Brilho instantâneo",
+    "categoria": "Pneus",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 69.9,
+    "descricao": "SM: É um produto de alto rendimento formulado especialmente à base de polímeros sintéticos com emulsões aromatizadas. Dá brilho instantâneo deixando um aroma suave, protegendo as superfícies contra futuros ressecamentos e perda de coloração de até 20 dias. Proporcionando repelência a líquidos e sujeiras. Usos recomendados e benefícios:? Condicionador de pneus e plásticos externos\n- Resistente à água e sujeira, Proteção de até 20 dias;utilizando uma espuma ou pincel. A superfície deve estar fria e sem a incidência solar. Diluição, Pronto para uso.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/clean-09.webp",
+      "img/produtos/09-sm-condicionador-de-pneus-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-09.webp"
+  },
+  {
+    "id": "exclusive-500-ml",
+    "nome": "Exclusive",
+    "sub": "Condicionador de pneus",
+    "categoria": "Pneus",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 62.9,
+    "descricao": "Exclusive: Produto que proporciona brilho instantâneo, protegendo as superfícies contra futuros ressecamentos e perda de coloração. Sua primeira aplicação dura em média 15 dias, porém, na medida em que mais aplicações são feitas, sua durabilidade vai aumentando, pois o condicionador de pneu Exclusive vai ancorando no pneu, fazendo que sua duração chegue até 30 dias. Usos recomendados e benefícios.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/clean-10.webp",
+      "img/produtos/10-exclusive-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-10.webp"
+  },
+  {
+    "id": "super-pretinho-5-l",
+    "nome": "Super Pretinho",
+    "sub": "Pneus e caixa de rodas",
+    "categoria": "Pneus",
+    "marca": "",
+    "volume": "5 L",
+    "preco": 129.9,
+    "descricao": "Super Pretinho: Produto desenvolvido para pneus e caixa de rodas, deixa a superfície brilhante conservando-a. Evita ancoragem de poeira.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/clean-11.webp",
+      "img/produtos/11-super-pretinho-5-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-11.webp"
+  },
+  {
+    "id": "super-pretinho-1-l",
+    "nome": "Super Pretinho",
+    "sub": "Pneus e caixa de rodas",
+    "categoria": "Pneus",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 45.99,
+    "descricao": "Super Pretinho: Produto desenvolvido para pneus e caixa de rodas, deixa a superfície brilhante conservando-a. Evita ancoragem de poeira.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/clean-12.webp",
+      "img/produtos/12-super-pretinho-1-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-12.webp"
+  },
+  {
+    "id": "pneu-pretinho-5-l",
+    "nome": "Pneu Pretinho",
+    "sub": "Embelezador de pneus",
+    "categoria": "Pneus",
+    "marca": "",
+    "volume": "5 L",
+    "preco": 62.9,
+    "descricao": "Pneu Pretinho: Embelezador de pneus de ótima durabilidade especialmente desenvolvido para conservar e dar brilho ao pneu de seu veículo, proporciona toque seco e evita ancoragem de poeira.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/clean-13.webp",
+      "img/produtos/13-pneu-pretinho-5-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-13.webp"
+  },
+  {
+    "id": "plastic-protection-500-ml",
+    "nome": "Plastic Protection",
+    "sub": "Protetor de plásticos",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 56.9,
+    "descricao": "Plastic Protection: Produto formulado especialmente à base de polímeros sintéticos que promove proteção e revitalização contra futuros ressecamentos ou perda de coloração. Promove repelência contra líquidos e durabilidade de até seis meses nos plásticos internos e dois meses nos plásticos externos. Pode ser utilizado em plásticos e borrachas deixando uma aparência de novo.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-14.webp",
+      "img/produtos/14-plastic-protection-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-14.webp"
+  },
+  {
+    "id": "plp-500-ml",
+    "nome": "PLP",
+    "sub": "Protetor de plásticos e vinis",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 59.9,
+    "descricao": "PLP: Produto inovador que traz um novo conceito na conservação de plásticos, vinis, borrachas e similares. Proporciona proteção duradoura e eficiente revitalizando cores e o aspecto original da superfície tratada protegendo contra raios UV.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-15.webp",
+      "img/produtos/15-plp-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-15.webp"
+  },
+  {
+    "id": "gel-car-cereja-e-avela-1-kg",
+    "nome": "Gel Car Cereja e Avelã",
+    "sub": "Protetor em gel",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "1 kg",
+    "preco": 49.9,
+    "descricao": "Gel Car Cereja e Avelã: Oferece proteção com secagem instantânea e livre de resíduos sobre superfícies plásticas, borrachas, como pneus, e courvin. Seu brilho moderado proporciona ótimo acabamento e rendimento deixando um aroma agradável.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-16.webp",
+      "img/produtos/16-gel-car-cereja-e-avela-1-kg.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-16.webp"
+  },
+  {
+    "id": "gel-car-sport-1-kg",
+    "nome": "Gel Car Sport",
+    "sub": "Protetor em gel",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "1 kg",
+    "preco": 45.9,
+    "descricao": "Gel Car Sport: Oferece proteção com secagem instantânea e livre de resíduos sobre superfícies plásticas, borrachas, como pneus, e courvin. Seu brilho moderado proporciona ótimo acabamento e rendimento deixando um aroma agradável.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-17.webp",
+      "img/produtos/17-gel-car-sport-1-kg.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-17.webp"
+  },
+  {
+    "id": "camaleao-1-5-l",
+    "nome": "Camaleão",
+    "sub": "Lava-auto concentrado",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "1,5 L",
+    "preco": 59.9,
+    "descricao": "Camaleão: Lava auto super concentrado com formulação que oferece alto poder de limpeza e, com sua ação anti water spot, não deixa resíduos de manchas sobre as superfícies ocasionadas pela água.\n\nDiluição Manual: 1:100\n- Máquina de espuma (espuma densa): 1:200\n- Máquina de espuma (espuma leve): 1:400.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-18.webp",
+      "img/produtos/18-camaleao-1-5-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-18.webp"
+  },
+  {
+    "id": "camaleao-1-l",
+    "nome": "Camaleão",
+    "sub": "Lava-auto concentrado",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 49.9,
+    "descricao": "Camaleão: Lava auto super concentrado com formulação que oferece alto poder de limpeza e, com sua ação anti water spot, não deixa resíduos de manchas sobre as superfícies ocasionadas pela água.\n\nDiluição Manual: 1:100\n- Máquina de espuma (espuma densa): 1:200\n- Máquina de espuma (espuma leve): 1:400.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-19.webp",
+      "img/produtos/19-camaleao-1-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-19.webp"
+  },
+  {
+    "id": "baunilha-snow-1-l",
+    "nome": "Baunilha Snow",
+    "sub": "Lava-auto hiperconcentrado",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 63.9,
+    "descricao": "Baunilha Snow: Lava auto hiper concentrado com formulação que oferece alto poder de limpeza e, com sua ação anti water spot, não deixa resíduos de manchas sobre as superfícies, ocasionadas pela água.\n\nDiluição, Snow foam - diluição 15x (espuma densa): 1:33\n- Snow foam - diluição 15x (espuma média): 1:47\n- Snow foam - diluição 15x (espuma leve): 1:67\n- Manual: 1:250\n- Máquina de espuma (espuma densa): 1:500\n- Máquina de espuma (espuma média): 1:700\n- Máquina de espuma (espuma leve): 1:1000.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-20.webp",
+      "img/produtos/20-baunilha-snow-1-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-20.webp"
+  },
+  {
+    "id": "car-wash-5-l",
+    "nome": "Car Wash",
+    "sub": "Shampoo automotivo",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "5 L",
+    "preco": 69.9,
+    "descricao": "Car Wash: É um produto especial para lavação de latarias e vidros de veículos de pequeno e grande porte, conferindo limpeza e brilho. Sua formulação é ideal na conservação das borrachas e frestas do veículo.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-21.webp",
+      "img/produtos/21-car-wash-5-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-21.webp"
+  },
+  {
+    "id": "car-wash-1-l",
+    "nome": "Car Wash",
+    "sub": "Shampoo automotivo",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 39.9,
+    "descricao": "Car Wash: É um produto especial para lavação de latarias e vidros de veículos de pequeno e grande porte, conferindo limpeza e brilho. Sua formulação é ideal na conservação das borrachas e frestas do veículo.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-22.webp",
+      "img/produtos/22-car-wash-1-l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-22.webp"
+  },
+  {
+    "id": "grafeno-coat-30-ml",
+    "nome": "Grafeno Coat",
+    "sub": "Revestimento de grafeno 9H",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "30 ml",
+    "preco": 369.9,
+    "descricao": "O produto é apresentado como um revestimento híbrido de grafeno 9H, com 5 anos de garantia na pintura automotiva. Entre os benefícios divulgados estão maior brilho e profundidade de cor, toque mais aveludado e maior repelência à água, óleo, sujeira e contaminantes.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-24.webp",
+      "img/produtos/24-grafeno-coat-30ml.webp"
+    ],
+    "video": "",
+    "destaque": true,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-24.webp"
+  },
+  {
+    "id": "restorfix",
+    "nome": "Restorfix",
+    "sub": "Restaurador de plásticos externos",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "",
+    "preco": 66.9,
+    "descricao": "Restaurador e protetor de plásticos externos da linha Alcance Profissional. Indicado para revitalizar e proteger plásticos externos; não deve ser tratado como um pretinho ou revitalizador convencional.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-25.webp",
+      "img/produtos/25-restorfix-alcance-500ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-25.webp"
+  },
+  {
+    "id": "ziox-500-ml",
+    "nome": "Ziox",
+    "sub": "Lava-auto desincrustante",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 45.9,
+    "descricao": "LAVA AUTO DESINCRUSTRANTE - REMOVE CHUVA ÁCIDA NA PINTURA E VIDROS 500 ML\n\nProduto super concentrado, totalmente biodegradável, desenvolvido com tensoativos de última geração e agentes anti-redepositantes dopados com nanopartículas.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-27.webp",
+      "img/produtos/27-ziox-500ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-27.webp"
+  },
+  {
+    "id": "aquo-alcalino-1-l",
+    "nome": "Aquo Alcalino",
+    "sub": "Lava-auto desengraxante",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 49.9,
+    "descricao": "LAVA AUTO DESENGRAXANTE HIPER CONCENTRADO DILUIÇÃO 1:400 Aquo Alcalino = pré-lavagem / desengraxante / limpeza pesada. É um lava-auto/desengraxante alcalino hiperconcentrado, com diluição máxima declarada de 1:400.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/clean-28.webp",
+      "img/produtos/28-aquo-alcalino-1l.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-28.webp"
+  },
+  {
+    "id": "sio3-water-off-50-ml",
+    "nome": "SiO3 Water Off",
+    "sub": "Cristalizador de vidros",
+    "categoria": "Vidros",
+    "marca": "",
+    "volume": "50 ml",
+    "preco": 45.9,
+    "descricao": "É um revestimento hidrorrepelente/cristalizador para vidros, não simplesmente um limpa-vidros ou um selante spray convencional.\n\nA fabricante informa que utiliza nanopartículas de silicato de sódio, dióxido de silício e agentes formadores de filme. A proposta é criar uma película aderida ao vidro, proporcionando repelência à água, resistência a contaminantes e maior resistência ao atrito das palhetas.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/clean-29.webp",
+      "img/produtos/29-sio3-water-off-50ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-29.webp"
+  },
+  {
+    "id": "oxiclean-500-ml",
+    "nome": "Oxiclean",
+    "sub": "Removedor de incrustações",
+    "categoria": "Vidros",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 39.9,
+    "descricao": "O OXICLEAN é essencialmente um removedor de contaminação/incrustação em vidros, com foco em:\n- Chuva ácida;\n- Marcas de água dura;\n- Gotas calcificadas;\n- Gordura e resíduos impregnados;\n- Respingos de cimento/concreto;\n- Preparação do vidro antes de aplicar um hidrorrepelente/cristalizador.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/clean-30.webp",
+      "img/produtos/30-oxiclean-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-30.webp"
+  },
+  {
+    "id": "wzt-500-ml",
+    "nome": "WZT",
+    "sub": "Selante protetor e hidratante",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 65.9,
+    "descricao": "SELANTE PROTETOR E HIDRATANTE DE LONGA DURAÇÃO A BASE DE SiO2\n\nTecnologia desenvolvida com nanopartículas de dióxido de silício (SiO2) e polímeros sintéticos.\n\nA combinação dessa junção de alto peso molecular é adicionada a fluidos de última geração (*e propelente encapsulado), melhorando a eficácia e criando uma membrana com excelente poder de fixação e brilho.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-31.webp",
+      "img/produtos/31-wzt-500-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-31.webp"
+  },
+  {
+    "id": "aplicador-mf-super-macio-7-10-cm",
+    "nome": "Aplicador MF Super Macio",
+    "sub": "Microfibra",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "7 × 10 cm",
+    "preco": 19.9,
+    "descricao": "Para que serve\n\nÉ um aplicador de microfibra macia, indicado para aplicação manual de diversos produtos de estética automotiva. O fabricante/revendedores indicam uso com:\n- Ceras\n- Selantes\n- Vitrificadores/coatings\n- Polidores\n- Renovadores de plásticos\n- Limpadores\n- Silicone e outros produtos de acabamento",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/clean-32.webp",
+      "img/produtos/32-aplicador-mf-super-macio.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-32.webp"
+  },
+  {
+    "id": "audaz-500-ml",
+    "nome": "Audaz",
+    "sub": "Protetor de plásticos internos",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 65.9,
+    "descricao": "Restaurador e Protetor de Plásticos Internos\n\nPrincipais aplicações:\n- Painéis\n- Plásticos internos\n- Borrachas internas\n- Acabamentos de portas\n- Consoles e demais revestimentos internos compatíveis",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-33.webp",
+      "img/produtos/33-audaz-500ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-33.webp"
+  },
+  {
+    "id": "vx-45-20-ml",
+    "nome": "VX 45",
+    "sub": "Vitrificador cerâmico",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "20 ml",
+    "preco": 79.9,
+    "descricao": "REVESTIMENTO CERÂMICO / VITRIFICADOR - PROTEÇÃO 20 ML R$ 79,90 Características / Benefícios Recomendado para proteção de pintura em automóveis, motocicletas, aeronaves e embarcações.\n\nINDICADO principalmente para ser usado sobre o verniz automotivo.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-34.webp",
+      "img/produtos/34-vx-45-20-ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-34.webp"
+  },
+  {
+    "id": "black-pro-500-ml",
+    "nome": "Black Pro",
+    "sub": "Selante restaurador",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 74.9,
+    "descricao": "SELANTE PROTECTANTE RESTAURDOR PNEUS - PLÁSTICOS - METAIS AÇÃO ANTIOXIDANTE\n\nTecnologia desenvolvida por componentes que formam um selante restaurador de longa duração composto por nanopartículas de SiO2 e TiO2 com adição de moléculas de Carbono©.\n\n.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-35.webp",
+      "img/produtos/35-black-pro-500ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-35.webp"
+  },
+  {
+    "id": "sensory-300-ml",
+    "nome": "Sensory",
+    "sub": "Selante sintético de nanotecnologia",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "300 ml",
+    "preco": 59.9,
+    "descricao": "SELANTE SINTÉTICO DE NANOTECNOLOGIA COM SIO2 E TIO2 (ATÉ 12 MESES )\n\nProduto desenvolvido por meio de nanotecnologia, composto por sílica-titânia (SiO2 + TiO2) dopada por fluídos de última geração e propelente.\n\nSua combinação molecular faz com que as nanopartículas penetrem e se integrem ao substrato da superfície com excelente fixação por um longo período, proporcionando resistência mecânica, melhor acabamento, toque super liso, super repelência a água e sujeiras, e proteção contra contaminantes atmosféricos e agentes químicos.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-36.webp",
+      "img/produtos/26-sensory-aerossol.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-36.webp"
+  },
+  {
+    "id": "vx-45-60-ml",
+    "nome": "VX 45",
+    "sub": "Vitrificador cerâmico",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "60 ml",
+    "preco": 199.9,
+    "descricao": "REVESTIMENTO CERÂMICO / VITRIFICADOR - PROTEÇÃO. VX45® é um produto de alta performance desenvolvido pela Alcance profissional em parceria com a Scientific Society Nanotechnology. Tecnologia VX45® é uma dispersão de nanopartículas de sílica-titânia (dióxido de silício e titânio ) que são organo modificadas com Carbono. Tornando estável em um fluido sobre adição de solventes, que após sua transição se caracteriza como cerâmica vítrea.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-37.webp",
+      "img/produtos/36-vx-45-60-ml.webp"
+    ],
+    "video": "",
+    "destaque": true,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-37.webp"
+  },
+  {
+    "id": "code-400-ml",
+    "nome": "Code",
+    "sub": "Vitrificador de plásticos",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "400 ml",
+    "preco": 99.9,
+    "descricao": "VITRIFICADOR DE PLÁSTICOS\n\nCODE é um revestimento de alto desempenho a base de nanopartículas de dióxido de silício (SiO2) e Titânio (TiO2), e foi desenvolvido para restaurar com efeito duradouro os plásticos externos em veículos.\n\nO revestimento formado pelo CODE em aerossol é de moderada flexibilidade recomendado para materiais plásticos ásperos e corrugados que não são pintados, tais como, para-choques, retrovisores, para-lamas, saias de escapamentos, para barros, protetores de assoalho dos chassis e etc.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-38.webp",
+      "img/produtos/37-code-400ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-38.webp"
+  },
+  {
+    "id": "exos-ultra-polidor",
+    "nome": "Exos Ultra Polidor",
+    "sub": "Todas as etapas do polimento",
+    "categoria": "Polimento",
+    "marca": "",
+    "volume": "",
+    "preco": 79.9,
+    "descricao": "Ultra Polidor para todas etapas do polimento\n\nPode ser utilizado em politriz rotativa e/ou roto orbital. Não possui cera, silicones ou mascaradores, proporciona resultado real. Remove anomalias, riscos e arranhões severos com rapidez e eficiência. EXOS® ULTRA POLIDOR contém vários tipos de abrasivos e tamanhos com distintos níveis de dureza que são dispersos em uma solução quimicamente reativa.",
+    "specs": [
+      "Categoria: Polimento"
+    ],
+    "fotos": [
+      "img/produtos/clean-39.webp",
+      "img/produtos/38-exos-ultra-polidor-azul.webp"
+    ],
+    "video": "",
+    "destaque": true,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-39.webp"
+  },
+  {
+    "id": "exos-4-in-1-wax-sio2-500-ml",
+    "nome": "Exos 4 in 1 Wax + SiO2",
+    "sub": "Polidor com proteção SiO2",
+    "categoria": "Polimento",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 79.9,
+    "descricao": "COMPOSTO POLIDOR COM PROTEÇÃO SIO2 - PARA TODAS ETAPAS DO POLIMENTO - À BASE D'ÁGUA\n\nProduto desenvolvido para ser usado em todas as etapas do polimento, sendo necessário apenas a troca de boinas.\n\nÉ à base de água, sustentável e com baixo VOC (Compostos Orgânicos Voláteis), além de biodegradável e apresentar menor toxicidade",
+    "specs": [
+      "Categoria: Polimento"
+    ],
+    "fotos": [
+      "img/produtos/clean-40.webp",
+      "img/produtos/39-exos-500-ml-4-in-1-rosa.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-40.webp"
+  },
+  {
+    "id": "exos-3-in-1-repintura",
+    "nome": "Exos 3 in 1 Repintura",
+    "sub": "Polidor para repintura",
+    "categoria": "Polimento",
+    "marca": "",
+    "volume": "",
+    "preco": 65.9,
+    "descricao": "Composto Polidor para todas etapas do polimento com proteção p/ repintura.\n\nProduto desenvolvido para ser usado em todas as etapas do polimento, sendo necessário apenas a troca de boinas. É à base de água, sustentável e com baixo VOC (Compostos Orgânicos Voláteis), além de biodegradável e apresentar menor toxicidade.",
+    "specs": [
+      "Categoria: Polimento"
+    ],
+    "fotos": [
+      "img/produtos/clean-41.webp",
+      "img/produtos/40-exos-3-in-1-repintura-verde.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-41.webp"
+  },
+  {
+    "id": "iron-z-1-l",
+    "nome": "Iron-Z",
+    "sub": "Descontaminante ferroso",
+    "categoria": "Descontaminação",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 59.9,
+    "descricao": "Descontaminante de partículas ferrosas\n\nIron-Z foi elaborado especificamente para remover contaminantes penetrantes de origem ferrosa que estão se oxidando na pintura de rodas e da carroceria veicular, que por consequência ocasiona uma perda de brilho e de transparência.\n\nProduto à base de um ativo químico amoniacal e enxofre coloidal nanoparticulado, que atua em conjunto com tensoativos aniônicos.\n\nEsse composto forma uma solução capaz de dissolver sólidos metálicos oxidados (contaminantes) em líquido, e ainda pode indicar ao profissional os locais exatos onde está contaminado na superfície, com uma mudança de cor.",
+    "specs": [
+      "Categoria: Descontaminação"
+    ],
+    "fotos": [
+      "img/produtos/clean-42.webp",
+      "img/produtos/41-iron-z-1-litro.webp"
+    ],
+    "video": "",
+    "destaque": true,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-42.webp"
+  },
+  {
+    "id": "iron-z-500-ml",
+    "nome": "Iron-Z",
+    "sub": "Descontaminante ferroso",
+    "categoria": "Descontaminação",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 39.9,
+    "descricao": "Descontaminante de partículas ferrosas\n\nIron-Z foi elaborado especificamente para remover contaminantes penetrantes de origem ferrosa que estão se oxidando na pintura de rodas e da carroceria veicular, que por consequência ocasiona uma perda de brilho e de transparência.",
+    "specs": [
+      "Categoria: Descontaminação"
+    ],
+    "fotos": [
+      "img/produtos/clean-43.webp",
+      "img/produtos/42-iron-z-500ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-43.webp"
+  },
+  {
+    "id": "reve-x-500-ml",
+    "nome": "Reve-X",
+    "sub": "Removedor de piche e cola",
+    "categoria": "Descontaminação",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 59.9,
+    "descricao": "REMOVEDOR DE PICHE E COLA\n\nFormulado com tensoativo biodegradável, e solvente orgânico.\n\nDesenvolvido exclusivamente para remover piches e colas.\n\nSeguro para aplicar em pintura envernizada, nos plásticos e metais.",
+    "specs": [
+      "Categoria: Descontaminação"
+    ],
+    "fotos": [
+      "img/produtos/clean-44.webp",
+      "img/produtos/43-reve-x-500ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-44.webp"
+  },
+  {
+    "id": "reve-x-1-l",
+    "nome": "Reve-X",
+    "sub": "Removedor de piche e cola",
+    "categoria": "Descontaminação",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 79.9,
+    "descricao": "Removedor de piche e cola\n\nFormulado com tensoativo biodegradável, e solvente orgânico.\n\nDesenvolvido exclusivamente para remover piches e colas.\n\nSeguro para aplicar em pintura envernizada, nos plásticos e metais.",
+    "specs": [
+      "Categoria: Descontaminação"
+    ],
+    "fotos": [
+      "img/produtos/clean-45.webp",
+      "img/produtos/44-reve-x-1-litro.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-45.webp"
+  },
+  {
+    "id": "blacker-400-ml",
+    "nome": "Blacker",
+    "sub": "Ceramic coating para pneus e plásticos",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "400 ml",
+    "preco": 65.9,
+    "descricao": "Ceramic Coating- selante revestimento/ pneus/plásticos/metais.\n\nTecnologia desenvolvida por componentes que formam um selante restaurador de longa duração composto por nanopartículas de SiO2 e TiO2, adicionadas a moléculas de Carbono©.\n\nA combinação dessa junção de alto peso molecular é adicionada a fluídos de última geração e propelente encapsulado, o que melhora a performance e facilita o uso do produto, criando uma película protetora com excelente acabamento e poder de restauração.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/clean-46.webp",
+      "img/produtos/45-blacker-400ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-46.webp"
+  },
+  {
+    "id": "fastsel-500-ml",
+    "nome": "Fastsel",
+    "sub": "Selante cerâmico hidro-reativo",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 45.9,
+    "descricao": "SELANTE CERÂMICO HIDRO REATIVO Tecnologia hidroreativa com nanopartículas de dióxido de silício (SiO2) e titânio coloidal criando uma membrana resistente com excelente poder de proteção, toque e brilho. FASTSEL® é ideal para entusiastas e profissionais que atuam em detalhamento e estética automotiva.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/clean-47.webp",
+      "img/produtos/46-fastsel-500ml.webp"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5,
+    "recorte": "img/cut/cut-47.webp"
+  },
+  {
+    "id": "restored-plastic-sio2",
+    "nome": "RESTORED PLASTIC SIO2",
+    "sub": "Restaurador de Plásticos 250ML O RESTORED PLASTIC SIO2 é o produto ideal pa",
+    "categoria": "Plásticos",
+    "marca": "",
+    "volume": "",
+    "preco": 99.9,
+    "descricao": "Restaurador de Plásticos 250ML O RESTORED PLASTIC SIO2 é o produto ideal para restaurar, condicionar e proteger superfícies originalmente pretas, como plásticos desbotados, courvin, couro e lonas marítimas. Com sua fórmula avançada à base de sílica, ele proporciona proteção UV, evitando a degradação do material e mantendo sua aparência de novo por muito mais tempo. Ideal para quem busca restaurar e preservar plásticos e outros materiais expostos ao desgaste diário.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-restored-plastic-sio2-406.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "natural-multi-cleaner-1l",
+    "nome": "Natural Multi-Cleaner 1L",
+    "sub": "Limpeza Eficiente e Segura O Natural Multi-Cleaner  é o limpador multifunci",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "1L",
+    "preco": 65.9,
+    "descricao": "Limpeza Eficiente e Segura O Natural Multi-Cleaner  é o limpador multifuncional e desengraxante de alta performance ideal para quem busca uma limpeza profunda e segura em diversos materiais. Desenvolvido com agentes naturais de alto poder de limpeza, este produto oferece uma solução eficaz para couro, courvin, plásticos e Cinto de segurança mantendo o cuidado necessário para evitar danos. Sua fórmula com pH neutro garante uma aplicação segura tanto para a superfície quanto para o meio ambiente. Além disso, o Natural Multi-Cleaner é biodegradável e não oferece riscos de corrosão ou manchas.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-natural-multi-cleaner-1l-416.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "visible-glass-500-ml",
+    "nome": "VISIBLE GLASS 500 ML",
+    "sub": "Visible Glass - Limpeza e Repelência para Vidros O Visible Glass é um produ",
+    "categoria": "Vidros",
+    "marca": "",
+    "volume": "500 ml",
+    "preco": 67.9,
+    "descricao": "Visible Glass - Limpeza e Repelência para Vidros O Visible Glass é um produto inovador de limpeza e repelência para vidros automotivos, desenvolvido para garantir máxima visibilidade e proteção. Seu poder de limpeza é aliado à hidrorrepelência de longa duração, proporcionando um acabamento impecável e maior segurança na direção, especialmente em condições adversas de clima. Com uma formulação concentrada, 500mL do Visible Glass rendem 5 Litros de produto pronto para uso, fazendo dele uma solução econômica e de alta performance.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-visible-glass-500-ml-421.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "kit-aplicador-manual-de-feltro-2un",
+    "nome": "KIT APLICADOR MANUAL DE FELTRO 2UN",
+    "sub": "Kit Aplicador Manual de Feltro 2UN: Solução Prática para Polimento de Vidro",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "2 unidades",
+    "preco": 39.9,
+    "descricao": "Kit Aplicador Manual de Feltro 2UN: Solução Prática para Polimento de Vidros e MetaisO Kit Aplicador Manual de Feltro 2UN é uma excelente escolha para profissionais e entusiastas da estética automotiva que buscam praticidade e eficiência no polimento de vidros e metais. Este kit é ideal para a aplicação de compostos de polimento em superfícies delicadas, oferecendo resultados rápidos e de alta qualidade. Com duas unidades inclusas, o kit oferece versatilidade e durabilidade, sendo uma ferramenta indispensável para quem deseja um acabamento impecável e sem esforço.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-kit-aplicador-manual-de-feltro-2un-427.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "vision-nobrecar-250ml",
+    "nome": "Vision Nobrecar 250ml",
+    "sub": "Vision - Removedor de Chuva Ácida em Vidros É um removedor de marcas d'água",
+    "categoria": "Vidros",
+    "marca": "Nobrecar",
+    "volume": "250ml",
+    "preco": 59.9,
+    "descricao": "Vision - Removedor de Chuva Ácida em Vidros É um removedor de marcas d'água (water spot) de alta performance desenvolvido especialmente para eliminar manchas difíceis e resíduos de chuva ácida em vidros e espelhos. Sua fórmula avançada age profundamente na superfície do vidro, restaurando a clareza e brilho originais. Ideal para uso em automóveis, janelas, boxes de banheiro e superfícies espelhadas, garantindo um acabamento cristalino e profissional. Com Vision da Nobrecar, a visibilidade é renovada, e a aparência impecável é restaurada, oferecendo uma visão sem obstruções. Diferente dos produtos ácidos, possui pH equilibrado, permitindo uma aplicação totalmente segura. Remove cristalizadores de vidros, como o Glass Coating da Nobrecar.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-vision-nobrecar-250ml-431.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "speed-glass",
+    "nome": "SPEED GLASS",
+    "sub": "Limpador de Vidros O Speed Glass é um limpador de vidros altamente eficaz, ",
+    "categoria": "Vidros",
+    "marca": "",
+    "volume": "",
+    "preco": 35.9,
+    "descricao": "Limpador de Vidros O Speed Glass é um limpador de vidros altamente eficaz, desenvolvido para proporcionar uma limpeza rápida e profunda em superfícies de vidro. Sua fórmula com pH balanceado garante a remoção eficiente de sujeiras, manchas e marcas, sem comprometer a integridade do material. Ideal para profissionais da estética automotiva que buscam agilidade e resultados impecáveis, o Speed Glass é a solução perfeita para manter os vidros sempre limpos e transparentes.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-speed-glass-438.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "escova-de-la",
+    "nome": "Escova de Lã",
+    "sub": "Para Limpeza de Couro - Suavidade e EficáciaA Escova de Lã para Limpeza de ",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "Unidade",
+    "preco": 19.9,
+    "descricao": "Para Limpeza de Couro - Suavidade e EficáciaA Escova de Lã para Limpeza de Couro é a solução ideal para quem busca uma limpeza eficiente e delicada. Desenvolvida com material impermeável e flexível, seu formato ergonômico permite alcançar até os lugares mais difíceis, proporcionando praticidade no dia a dia. Ao combinar-se com produtos de limpeza específicos, a escova garante um alto poder de limpeza sem causar danos ao couro, tornando-a indispensável para profissionais e entusiastas da estética automotiva.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-escova-de-la-453.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "natural-multi-cleaner",
+    "nome": "NATURAL MULTI CLEANER",
+    "sub": "Limpador de Couro Multi Funcional e Desengraxante de Alta Performance O Nat",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "",
+    "preco": 39.9,
+    "descricao": "Limpador de Couro Multi Funcional e Desengraxante de Alta Performance O Natural Multi-Cleaner  é o limpador multifuncional e desengraxante de alta performance ideal para quem busca uma limpeza profunda e segura em diversos materiais. Desenvolvido com agentes naturais de alto poder de limpeza, este produto oferece uma solução eficaz para couro, courvin, plásticos e cinto de segurança mantendo o cuidado necessário para evitar danos. Sua fórmula com pH neutro garante uma aplicação segura tanto para a superfície quanto para o meio ambiente. Além disso, o Natural Multi-Cleaner é biodegradável e não oferece riscos de corrosão ou manchas.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-natural-multi-cleaner-458.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "pano-magico-limpa-vidros",
+    "nome": "Pano Mágico Limpa Vidros",
+    "sub": "Proporciona limpeza rápida dos vidros do para -brisa, espelhos, laterais e ",
+    "categoria": "Vidros",
+    "marca": "",
+    "volume": "",
+    "preco": 19.9,
+    "descricao": "Proporciona limpeza rápida dos vidros do para -brisa, espelhos, laterais e traseiro, sem deixar manchas.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-pano-magico-limpa-vidros-469.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "pano-magico-50-80-600-gsm",
+    "nome": "Pano Mágico 50×80 600 GSM",
+    "sub": "desenvolvido especialmente para a secagem de veículos, com altíssima absorç",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "600 GSM",
+    "preco": 59.9,
+    "descricao": "desenvolvido especialmente para a secagem de veículos, com altíssima absorção e secagem rápida.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-pano-magico-50-80-600-gsm-476.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "toalha-de-microfibra-extra-soft-320-gsm-40-60",
+    "nome": "Toalha de Microfibra Extra Soft 320 GSM 40×60",
+    "sub": "Material de microfibra proporciona uma limpeza eficaz e suave",
+    "categoria": "Acessórios",
+    "marca": "Ákora",
+    "volume": "40×60 cm · 320 GSM",
+    "preco": 22.9,
+    "descricao": "Material de microfibra proporciona uma limpeza eficaz e suave. Pano Mágico Akora. Limpeza Interna e Externa do Carro. Remoção de Polidores e Ceras Seca o Carro com Facilidade. Limpa Apenas com Água e Não Deixa Fiapo.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-toalha-de-microfibra-extra-soft-320-gsm-40-60-486.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "pano-microfibra-lustro-40-40-500-gsm",
+    "nome": "Pano Microfibra Lustro 40×40 500 GSM",
+    "sub": "O Pano Purple 40x40 Sem Costura 500gsm da Akora é a escolha ideal para quem",
+    "categoria": "Acessórios",
+    "marca": "Ákora",
+    "volume": "40×40 cm · 500 GSM",
+    "preco": 19.9,
+    "descricao": "O Pano Purple 40x40 Sem Costura 500gsm da Akora é a escolha ideal para quem busca eficiência e qualidade na limpeza automotiva. Feito de microfibra de alta qualidade, este pano oferece uma altíssima absorção, garantindo uma limpeza eficaz sem riscar ou danificar superfícies delicadas.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-pano-microfibra-lustro-40-40-500-gsm-496.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "pano-magico-uso-geral-akora",
+    "nome": "Pano Mágico Uso Geral Ákora",
+    "sub": "Tamanho: 40X40 cm Gramatura: 200 GSM \nDisponível nas cores Azul, Amarelo, V",
+    "categoria": "Acessórios",
+    "marca": "Ákora",
+    "volume": "",
+    "preco": 9.9,
+    "descricao": "Tamanho: 40X40 cm Gramatura: 200 GSM \nDisponível nas cores Azul, Amarelo, Verde , Rosa Este produto é ideal para lavagem a seco, oferecendo versatilidade para limpeza interna e externa de veículos. Além de eficiente, pode ser reutilizado várias vezes, tornando-se uma opção econômica.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-pano-magico-uso-geral-akora-507.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "vantage-dx-5-texas-5lt",
+    "nome": "VANTAGE DX 5 TEXAS 5LT",
+    "sub": "Detergente Desengraxante (remoção de óleos, graxas e gorduras) Desincrustan",
+    "categoria": "Lavagem",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 75.9,
+    "descricao": "Detergente Desengraxante (remoção de óleos, graxas e gorduras) Desincrustante (remoção de resíduos e sujeiras de maior aderência) Alta Limpeza Multiuso",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-vantage-dx-5-texas-5lt-512.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "limpa-carpetes-texas-5lt",
+    "nome": "LIMPA CARPETES TEXAS 5LT",
+    "sub": "Carpetes e capachos residenciais, comerciais ou automotivos",
+    "categoria": "Lavagem",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 59.9,
+    "descricao": "Carpetes e capachos residenciais, comerciais ou automotivos. Tapetes e passadeiras. Estofados (como sofás, poltronas e bancos de carros).",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-limpa-carpetes-texas-5lt-519.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "texas-bio-diesel-plus-5lt",
+    "nome": "TEXAS BIO DIESEL PLUS 5LT",
+    "sub": "Finalizador de Brilho: Aplicado após a lavagem para dar acabamento estético",
+    "categoria": "Plásticos",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 69.9,
+    "descricao": "Finalizador de Brilho: Aplicado após a lavagem para dar acabamento estético em superfícies plásticas, borrachas e chassis. Ação Protetiva: Cria uma película que ajuda a repelir a poeira e protege as partes inferiores do veículo contra a ação do tempo e oxidação. Revitalização: Devolve o aspecto de novo para superfícies foscas ou ressecadas pela sujeira pesada.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-texas-bio-diesel-plus-5lt-524.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "detergente-max-texas-5lt",
+    "nome": "DETERGENTE MAX TEXAS 5LT",
+    "sub": "Brilho e Proteção: Limpa a lataria enquanto realça o brilho natural da pint",
+    "categoria": "Lavagem",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 59.9,
+    "descricao": "Brilho e Proteção: Limpa a lataria enquanto realça o brilho natural da pintura, deixando uma camada protetora. Limpeza sem Agressão: Por ser um detergente automotivo equilibrado, ele remove a sujeira comum do dia a dia (como poeira e fuligem) sem remover ceras ou selantes previamente aplicados. Fórmula Concentrada: Permite que uma pequena quantidade de produto renda uma grande quantidade de solução pronta para uso.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-detergente-max-texas-5lt-529.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "ativado-super-acido-1lt",
+    "nome": "ATIVADO SUPER ÁCIDO 1LT",
+    "sub": "Alto Poder de Remoção: Remove com facilidade terra, lama calcificada, ferru",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "1L",
+    "preco": 19.9,
+    "descricao": "Alto Poder de Remoção: Remove com facilidade terra, lama calcificada, ferrugem e incrustações minerais. Limpeza Pesada: Ideal para a lavagem de chassis, caixas de roda, motores e superfícies de alumínio ou ferro. Alta Performance: Age rapidamente amolecendo a sujeira incrustada para facilitar o enxágue com lavadoras de alta pressão. Atenção: Por se tratar de um desincrustante ácido profissional, o uso de Equipamentos de Proteção Individual (EPIs) como luvas e óculos é indispensável durante o manuseio. Evite também a aplicação em vidros ou superfícies aquecidas pelo sol para não causar manchas.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-ativado-super-acido-1lt-543.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "limpa-pneus-texas-5lt",
+    "nome": "LIMPA PNEUS TEXAS 5LT",
+    "sub": "Máximo Brilho: Deixa os pneus com aquele aspecto de novos, gerando um brilh",
+    "categoria": "Pneus",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 79.9,
+    "descricao": "Máximo Brilho: Deixa os pneus com aquele aspecto de novos, gerando um brilho intenso e uniforme. Proteção Prolongada: Cria uma película protetora que ajuda a repelir a água e evita o ressecamento precoce da borracha causado pelos raios solares e intempéries. Fórmula Concentrada: Garante excelente rendimento e fixação na superfície, evitando que o produto espirre na lataria do veículo logo após a aplicação.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-limpa-pneus-texas-5lt-558.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "texas-dry-lavagem-a-seco-5lt",
+    "nome": "TEXAS DRY LAVAGEM A SECO 5LT",
+    "sub": "Limpeza a Seco Sem Riscos: Contém agentes lubrificantes que envolvem as par",
+    "categoria": "Lavagem",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 69.9,
+    "descricao": "Limpeza a Seco Sem Riscos: Contém agentes lubrificantes que envolvem as partículas de poeira e sujeira leve, permitindo que elas sejam removidas com um pano de microfibra sem arranhar a pintura. Acabamento com Brilho: Deixa uma camada protetora que realça o brilho da pintura logo após a remoção da sujeira. Ação Concentrada: Pode ser diluído em água conforme o nível de sujidade do veículo, garantindo alto rendimento para profissionais.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-texas-dry-lavagem-a-seco-5lt-583.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "texas-mol-pro-5lt",
+    "nome": "TEXAS MOL PRO 5LT",
+    "sub": "Detergente Desengraxante: Remove com extrema facilidade óleos, graxas, gord",
+    "categoria": "Lavagem",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 79.9,
+    "descricao": "Detergente Desengraxante: Remove com extrema facilidade óleos, graxas, gorduras e ceras acumuladas. Fórmula Concentrada: Garante excelente rendimento e alto poder de espumação quando utilizado em canhões de espuma (snow foam) ou lavadoras de pressão. Limpeza de Superfícies Complexas: É muito utilizado na lavagem de motores, caixas de roda, chassis de veículos e pisos de oficinas mecânicas ou indústrias.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-texas-mol-pro-5lt-607.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "silicone-gel-texas-3-6lt",
+    "nome": "SILICONE GEL TEXAS 3,6LT",
+    "sub": "Finalizador de Alto Brilho: Restaura o aspecto original e realça o brilho d",
+    "categoria": "Plásticos",
+    "marca": "Texas",
+    "volume": "3,6L",
+    "preco": 79.9,
+    "descricao": "Finalizador de Alto Brilho: Restaura o aspecto original e realça o brilho de plásticos foscos, borrachas e vinis. Aplicação Interna e Externa: Ideal para ser utilizado em painéis, laterais de porta, para-choques plásticos, frisos e pneus. Camada de Proteção: Cria uma película protetora que ajuda a evitar o ressecamento precoce e o desbotamento das peças causados pela exposição ao sol e raios UV. Secagem Rápida: Possui uma fórmula de consistência firme que facilita a espalhabilidade e evita que o produto fique com aspecto pegajoso ou escorra.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-silicone-gel-texas-3-6lt-626.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "pasta-desengraxante-para-as-maos",
+    "nome": "PASTA DESENGRAXANTE PARA AS MÃOS",
+    "sub": "Limpeza Pesada de Mãos: É amplamente utilizada por mecânicos, metalúrgicos ",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "",
+    "preco": 39.9,
+    "descricao": "Limpeza Pesada de Mãos: É amplamente utilizada por mecânicos, metalúrgicos e operadores de máquinas para remover graxas, óleos, tintas, fuligem e sujeiras profundas da pele sem agredi-la excessivamente. Limpeza de Superfícies: Também pode ser aplicada na remoção de gorduras e incrustações oleosas em ferramentas, bancadas de trabalho e pisos de oficinas. Ação Rápida: Possui agentes desengraxantes que quebram as moléculas de óleo facilmente, permitindo uma limpeza rápida com ou sem o uso de água abundante para o enxágue.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-pasta-desengraxante-para-as-maos-647.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "shampoo-auto-brilho-texas-5lt",
+    "nome": "SHAMPOO AUTO BRILHO TEXAS 5LT",
+    "sub": "Efeito Autobrilho: Contém componentes em sua fórmula que ativam e intensifi",
+    "categoria": "Lavagem",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 79.9,
+    "descricao": "Efeito Autobrilho: Contém componentes em sua fórmula que ativam e intensificam o brilho da pintura logo após o enxágue e a secagem. Ação Condicionadora: Ajuda a preservar e renovar o aspecto visual do veículo, deixando uma película protetora suave que repele a água e a poeira por mais tempo. Limpeza Segura: Possui pH equilibrado para remover a sujeira do dia a dia de maneira eficiente sem remover ceras, selantes ou vitrificadores aplicados na superfície.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-shampoo-auto-brilho-texas-5lt-652.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "mult-extra-texas-5lt",
+    "nome": "MULT EXTRA TEXAS 5LT",
+    "sub": "Poder de Limpeza Elevado: Remove com facilidade óleos, graxas, gorduras e s",
+    "categoria": "Proteção",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 59.9,
+    "descricao": "Poder de Limpeza Elevado: Remove com facilidade óleos, graxas, gorduras e sujeiras incrustadas em superfícies diversas. Fácil Aplicação: Pode ser utilizado em diferentes métodos de lavagem, agindo de forma rápida e exigindo menos esforço físico na esfregação. Ação Concentrada: Permite ótimos níveis de diluição em água de acordo com o grau de sujeira, o que garante um excelente custo-benefício para o profissional.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-mult-extra-texas-5lt-657.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "ativado-5-acido-texas-5lt",
+    "nome": "ATIVADO 5 ÁCIDO TEXAS 5LT",
+    "sub": "Alta Performance em Limpeza Pesada: Desenvolvido para a limpeza profunda de",
+    "categoria": "Lavagem",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 59.9,
+    "descricao": "Alta Performance em Limpeza Pesada: Desenvolvido para a limpeza profunda de chassis de veículos, caixas de roda, motores e frotas de grande porte (como caminhões e tratores). Alto Poder de Remoção: Remove com extrema facilidade incrustações de terra, barro calcificado, fuligem de freio, ferrugem e resíduos minerais superficiais. Ação em Alumínio e Metais: Muito utilizado para limpar e clarear superfícies de alumínio (como baús de caminhão e rodas) que perderam o brilho devido à oxidação.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-ativado-5-acido-texas-5lt-662.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "texas-dx5-alcalino-5lt",
+    "nome": "TEXAS DX5 ALCALINO 5LT",
+    "sub": "Alta Performance em Limpeza Pesada: Especialmente desenvolvido para a lavag",
+    "categoria": "Lavagem",
+    "marca": "Texas",
+    "volume": "5L",
+    "preco": 59.9,
+    "descricao": "Alta Performance em Limpeza Pesada: Especialmente desenvolvido para a lavagem de chassis, motores, caixas de roda e frotas de grande porte, como tratores e caminhões (conforme ilustrado na imagem do rótulo). Alto Poder Desengraxante: Remove com extrema facilidade óleos, graxas, gorduras incrustadas e ceras acumuladas nas superfícies. Ação Combinada: Funciona perfeitamente em conjunto com o desincrustante ácido (Ativado) para realizar a lavagem completa de chassis e remoção total de sujeiras de origens distintas.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-texas-dx5-alcalino-5lt-667.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "pincel-detail-interno-sgt-tools-und",
+    "nome": "PINCEL DETAIL INTERNO SGT TOOLS UND",
+    "sub": "Cerdas Ultra Macias: Desenvolvido com cerdas sintéticas extremamente suaves",
+    "categoria": "Acessórios",
+    "marca": "SGT Tools",
+    "volume": "Unidade",
+    "preco": 15.9,
+    "descricao": "Cerdas Ultra Macias: Desenvolvido com cerdas sintéticas extremamente suaves e de corte curvo para limpar superfícies delicadas sem causar riscos ou arranhões. Aplicações de Precisão: Ideal para a remoção de poeira e detalhamento de componentes internos sensíveis, como saídas de ar-condicionado, botões de painel, telas multimídia, painéis de instrumentos em black piano, volantes e costuras de bancos de couro. Design Ergonômico: O formato curto do cabo oferece excelente controle de pressão e conforto para o profissional durante longas jornadas de trabalho.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-pincel-detail-interno-sgt-tools-und-687.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "pincel-detalhamento-externo-und",
+    "nome": "PINCEL DETALHAMENTO EXTERNO UND",
+    "sub": "VONIX Cerdas Sintéticas Resistentes: Diferente dos modelos internos de cerd",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "Unidade",
+    "preco": 15.9,
+    "descricao": "VONIX Cerdas Sintéticas Resistentes: Diferente dos modelos internos de cerdas ultra macias, os pincéis azuis externos usam filamentos sintéticos de dureza média que oferecem maior poder de agitação mecânica. Resistência Química: Suas cerdas e o cabo de polipropileno são altamente resistentes a produtos químicos fortes, como os desengraxantes alcalinos (solupan) e desincrustantes ácidos (intercap). Aplicações Recomendadas: Perfeitos para a limpeza minuciosa de rodas, escapamentos, parafusos, grades frontais, caixas de roda, cantos de faróis, soleiras de porta e compartimento do motor.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-pincel-detalhamento-externo-und-707.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "luva-de-micro-fibra-sigma-tools",
+    "nome": "LUVA DE MICRO FIBRA SIGMA TOOLS",
+    "sub": "Gramatura de 1600 GSM: Possui uma alta densidade de fibras, o que se traduz",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "",
+    "preco": 39.9,
+    "descricao": "Gramatura de 1600 GSM: Possui uma alta densidade de fibras, o que se traduz em uma capacidade excepcional de reter água e espuma de shampoo automotivo. Formato de Tentáculos (Chenille): O design em pequenas tiras aumenta a área de contato e permite reter de forma segura as partículas de poeira e terra dentro dos vãos da microfibra. Isso evita o atrito direto com a lataria, reduzindo drasticamente o risco de gerar microrriscos (swirls) na pintura. Remoção de Insetos (Dupla Face): Geralmente, o lado oposto desses modelos conta com uma tela de textura específica projetada para a remoção suave de insetos incrustados na grade frontal, para-choque e vidros. Punho Elástico: Garante firmeza no encaixe da mão do operador, evitando que a luva escorregue ou caia no chão durante o processo, o que comprometeria as fibras com sujeiras do piso.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-luva-de-micro-fibra-sigma-tools-720.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "snow-foam-plus-sgt-9919",
+    "nome": "SNOW FOAM PLUS SGT-9919",
+    "sub": "Design Super Leve: O formato do copo de 1L foi redesenhado para oferecer me",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "1 L",
+    "preco": 349.9,
+    "descricao": "Design Super Leve: O formato do copo de 1L foi redesenhado para oferecer melhor ergonomia e equilíbrio quando acoplado à pistola da lavadora, cansando menos o operador. Espuma Densa e Regulável: Conta com um bico frontal vermelho com regulagem de leque (permite ajustar a abertura da pulverização) e um registro superior preto que controla o fluxo de produto, dosando a espessura da espuma. Aplicação em 360°: O sistema interno foi projetado para permitir que o canhão pulverize produto eficientemente em qualquer ângulo, facilitando a aplicação em caixas de roda e partes inferiores. Kit de Giclês Intercambiáveis: Geralmente, acompanha diferentes tamanhos de giclê (como o de 1,1mm para lavadoras residenciais de menor vazão e o de 1,3mm para modelos profissionais), garantindo uma espuma espessa (barba de papai noel) independente da potência da sua máquina.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-snow-foam-plus-sgt-9919-736.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "esponja-aplicadora-de-cera-soft99-authentic-premium",
+    "nome": "Esponja Aplicadora De Cera Soft99 Authentic Premium",
+    "sub": "acessório automotivo de alta qualidade desenvolvido especialmente para a ap",
+    "categoria": "Acessórios",
+    "marca": "Soft99",
+    "volume": "",
+    "preco": 9.9,
+    "descricao": "acessório automotivo de alta qualidade desenvolvido especialmente para a aplicação uniforme de ceras (como a famosa cera de carnaúba Authentic Premium), selantes, hidratantes de couro e silicones.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-esponja-aplicadora-de-cera-soft99-authentic-premium-754.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "glaco-zero-repelente-para-retrovisores-e-cameras-de-re",
+    "nome": "Glaco Zero – Repelente para Retrovisores e Câmeras de Ré",
+    "sub": "Produto específico da linha GLACO SOFT99 desenvolvido para retrovisores ext",
+    "categoria": "Vidros",
+    "marca": "Soft99",
+    "volume": "",
+    "preco": 56.9,
+    "descricao": "Produto específico da linha GLACO SOFT99 desenvolvido para retrovisores externos e câmeras de ré. Cria uma película antiaderente que impede a água de grudar, funcionando a “ZERO” km/h, ou seja, sem necessidade de movimento do veículo. Desenvolvido com nanotecnologia japonesa, é único no mercado mundial.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-glaco-zero-repelente-para-retrovisores-e-cameras-de-re-760.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "big-glaco-120ml-da-soft99",
+    "nome": "Big Glaco 120ml da Soft99",
+    "sub": "É o cristalizador e repelente de água para para-brisas mais famoso da marca",
+    "categoria": "Vidros",
+    "marca": "Soft99",
+    "volume": "120ml",
+    "preco": 116.9,
+    "descricao": "É o cristalizador e repelente de água para para-brisas mais famoso da marca em sua versão de maior rendimento. Ele cria uma película hidrofóbica potente que faz as gotas de chuva correrem sozinhas para fora do vidro em velocidades acima de 45 km/h, dispensando o uso do limpador em chuvas moderadas. Luva para Lavagem Automotiva FSE Concept of Detail",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-big-glaco-120ml-da-soft99-771.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "luva-para-lavagem-automotiva-fse-concept-of-detail-da-soft99",
+    "nome": "Luva para Lavagem Automotiva FSE Concept of Detail da Soft99",
+    "sub": "Acessório profissional dupla face projetado para garantir eficiência e prot",
+    "categoria": "Acessórios",
+    "marca": "Soft99",
+    "volume": "",
+    "preco": 39.9,
+    "descricao": "Acessório profissional dupla face projetado para garantir eficiência e proteção total contra riscos durante a limpeza do veículo",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-luva-para-lavagem-automotiva-fse-concept-of-detail-da-soft99-779.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "esponja-para-rodas-digloss-kamitore-sponge-da-soft99",
+    "nome": "Esponja para Rodas DiGloss Kamitoré Sponge da Soft99",
+    "sub": "acessório profissional de alta resistência projetado especificamente para a",
+    "categoria": "Acessórios",
+    "marca": "Soft99",
+    "volume": "",
+    "preco": 49.9,
+    "descricao": "acessório profissional de alta resistência projetado especificamente para a limpeza detalhada de rodas de liga leve, rodas de aço e calotas . Graças ao seu formato inteligente e flexível, ela alcança as áreas internas (como o \"barril\" ou fundo da roda) e vãos estreitos entre os raios onde as mãos ou luvas comuns não conseguem entrar.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-esponja-para-rodas-digloss-kamitore-sponge-da-soft99-787.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "kit-pincel-de-lavagem-automotiva-digloss-kamitore-da-soft99",
+    "nome": "Kit Pincel de Lavagem Automotiva Digloss Kamitoré da Soft99",
+    "sub": "é um conjunto profissional composto por dois pincéis de tamanhos diferentes",
+    "categoria": "Acessórios",
+    "marca": "Soft99",
+    "volume": "",
+    "preco": 79.9,
+    "descricao": "é um conjunto profissional composto por dois pincéis de tamanhos diferentes, desenvolvidos especificamente para a limpeza detalhada e impecável de rodas automotivas . Com um design arrojado e ergonômico, esses pincéis alcançam com facilidade os vãos mais estreitos e áreas de difícil acesso do aro.",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-kit-pincel-de-lavagem-automotiva-digloss-kamitore-da-soft99-792.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "hybrid-ceramic-wash-500ml",
+    "nome": "Hybrid Ceramic Wash 500ml",
+    "sub": "é um lava-autos 3 em 1 de última geração que combina limpeza eficiente, bri",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "500ml",
+    "preco": 45.9,
+    "descricao": "é um lava-autos 3 em 1 de última geração que combina limpeza eficiente, brilho intenso, toque aveludado e proteção da pintura em uma única aplicação. Sua fórmula avançada desenvolvida com nanotecnologia une o poder do SiO₂ (sílica) com a Carnaúba Nano",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-hybrid-ceramic-wash-500ml-797.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "prot-water-off-cristalizador-de-vidro",
+    "nome": "PROT WATER OFF CRISTALIZADOR DE VIDRO",
+    "sub": "Prot Water Off da Protelim é um cristalizador de vidros de alta performance",
+    "categoria": "Vidros",
+    "marca": "Protelim",
+    "volume": "",
+    "preco": 45.9,
+    "descricao": "Prot Water Off da Protelim é um cristalizador de vidros de alta performance desenvolvido com uma fórmula inovadora à base de água. Ele foi projetado para criar uma película invisível super-hidrofóbica sobre o vidro, aumentando radicalmente a visibilidade e a segurança do motorista sob chuvas intensas.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-prot-water-off-cristalizador-de-vidro-802.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "xtreme-mol-detergente-500ml",
+    "nome": "XTREME MOL DETERGENTE 500ML",
+    "sub": "O Xtreme Mol da Protelim é um detergente desengraxante automotivo superconc",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 25.9,
+    "descricao": "O Xtreme Mol da Protelim é um detergente desengraxante automotivo superconcentrado, levemente alcalino, formulado com a tecnologia Citrus Power através do D'Limoneno (solvente natural extraído da casca da laranja). Ele é famoso no mercado por sua alta capacidade de flotação, desprendendo lamas pesadas, barro, graxas e óleos com extrema rapidez sem agredir os componentes do veículo.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-xtreme-mol-detergente-500ml-808.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "speedy-wax-nano",
+    "nome": "Speedy Wax Nano",
+    "sub": "O Speedy Wax Nano da Protelim (frequentemente chamado de Speed Wax) é uma c",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "",
+    "preco": 59.9,
+    "descricao": "O Speedy Wax Nano da Protelim (frequentemente chamado de Speed Wax) é uma cera spray rápida de alta performance que combina Carnaúba Nano com SiO₂ (sílica). Ela foi desenvolvida para quem busca o máximo de brilho, toque aveludado e proteção hidrofóbica em poucos minutos, sendo o produto ideal para a manutenção pós-lavagem.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-speedy-wax-nano-812.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "prot-sol-400-5lt",
+    "nome": "PROT SOL 400 5LT",
+    "sub": "O Prot Sol 400 da Protelim é um detergente desengraxante alcalino concentra",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "5L",
+    "preco": 79.9,
+    "descricao": "O Prot Sol 400 da Protelim é um detergente desengraxante alcalino concentrado de ação pesada (tipo \"Solupan\"), formulado especificamente para a limpeza profunda de chassis de veículos, motores, caixas de roda e maquinários agrícolas. É uma das soluções mais tradicionais do mercado para \"derreter\" graxas antigas, óleos impregnados e sujeiras minerais de alta aderência , diluição de até 1:70",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-prot-sol-400-5lt-819.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "prot-sh-1000-lt",
+    "nome": "PROT SH 1000 LT",
+    "sub": "O Prot SH 1000 da Protelim é um shampoo e lava-autos neutro superconcentrad",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "1 L",
+    "preco": 59.9,
+    "descricao": "O Prot SH 1000 da Protelim é um shampoo e lava-autos neutro superconcentrado desenvolvido com foco em alta espumação, excelente poder de lubrificação e alto rendimento. Ele faz parte da linha profissional da marca (ao lado do SH 400 e SH 800) e é a opção mais concentrada e eficiente da categoria, sendo o favorito de lava-rápidos de alta rotatividade e estéticas automotivas devido ao seu excelente custo por lavagem , diluição 1:120",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-prot-sh-1000-lt-824.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "prot-sh-400-5lt",
+    "nome": "PROT SH 400 5LT",
+    "sub": "O Prot SH 400 da Protelim é um detergente e lava-autos neutro concentrado d",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "5L",
+    "preco": 49.9,
+    "descricao": "O Prot SH 400 da Protelim é um detergente e lava-autos neutro concentrado de entrada da linha profissional da marca. Ele foi desenvolvido para a lavagem geral de carrocerias e superfícies pintadas de veículos, embarcações e aeronaves, oferecendo um ótimo poder de limpeza combinado com um acabamento de excelente brilho pós-lavagem, diluição 1:50",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-prot-sh-400-5lt-828.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "prot-glass-500-ml",
+    "nome": "PROT GLASS 500 ML",
+    "sub": "O Prot Glass da Protelim é um limpa-vidros automotivo e residencial de alta",
+    "categoria": "Vidros",
+    "marca": "Protelim",
+    "volume": "500 ml",
+    "preco": 19.9,
+    "descricao": "O Prot Glass da Protelim é um limpa-vidros automotivo e residencial de alta performance, famoso por seu altíssimo poder desengordurante e secagem ultrarrápida. Ele foi desenvolvido para remover aquela película de gordura, marcas de dedos e poeira que deixam os vidros opacos e causam reflexos perigosos ao dirigir à noite ou sob chuva.",
+    "specs": [
+      "Categoria: Vidros"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-prot-glass-500-ml-833.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "power-wash-500ml",
+    "nome": "POWER WASH 500ML",
+    "sub": "O Power Wash da Protelim é um lava-autos e shampoo automotivo neutro de alt",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 25.9,
+    "descricao": "O Power Wash da Protelim é um lava-autos e shampoo automotivo neutro de altíssima performance, consagrado no mercado de detalhamento por seu rendimento extremo de até 1:500 e polímeros de alto brilho Diferente de shampoos comuns, sua fórmula ultra concentrada foi desenvolvida para gerar uma espuma altamente estável e com excelente lubrificação, minimizando drasticamente o atrito da esfregação para evitar os temidos microrriscos (teias de aranha) no verniz do veículo. Tudo isso acompanhado por uma marcante fragrância de cereja (Wild Cherry)",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-power-wash-500ml-843.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "power-tire-500ml",
+    "nome": "POWER TIRE 500ML",
+    "sub": "O Power Tire da Protelim é um revitalizador e pretinho para pneus premium d",
+    "categoria": "Pneus",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 69.9,
+    "descricao": "O Power Tire da Protelim é um revitalizador e pretinho para pneus premium de alta performance, famoso por proporcionar um acabamento de brilho intenso com aspecto \"molhado\", toque seco e longa durabilidade. Sua fórmula exclusiva foi desenvolvida com polímeros avançados que se fixam na borracha, garantindo alta resistência à água da chuva e a lavagens consecutivas, o que evita que o produto saia facilmente ou respingue na lataria do carro quando o veículo entra em movimento.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-power-tire-500ml-849.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "one-pro-4x1-polidor",
+    "nome": "ONE PRO 4X1 POLIDOR",
+    "sub": "O One Pro 4 em 1 da Protelim é um composto polidor All-in-One (tudo em um) ",
+    "categoria": "Polimento",
+    "marca": "Protelim",
+    "volume": "",
+    "preco": 59.9,
+    "descricao": "O One Pro 4 em 1 da Protelim é um composto polidor All-in-One (tudo em um) de tecnologia alemã, desenvolvido para realizar todas as etapas do polimento automotivo — corte, refino, lustro e proteção — utilizando um único produto. Sua fórmula inovadora é feita à base de água e conta com micropartículas abrasivas inteligentes combinadas com Carnaúba Nano. Ele é altamente indicado para hobbistas e profissionais que buscam eliminar a complicação de várias etapas, economizando tempo e insumos, e garantindo um mascaramento nulo por ser livre de óleos pesados",
+    "specs": [
+      "Categoria: Polimento"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-one-pro-4x1-polidor-856.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "multi-eco-apc-1-5lt",
+    "nome": "MULTI ECO APC 1,5LT",
+    "sub": "O Multi Ecco APC da Protelim (frequentemente buscado como Multi Eco) é um m",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "1,5L",
+    "preco": 35.9,
+    "descricao": "O Multi Ecco APC da Protelim (frequentemente buscado como Multi Eco) é um multilimpador de alta performance (All Purpose Cleaner) superconcentrado. Sua fórmula inovadora possui pH equilibrado (neutro) e foi desenvolvida para realizar limpezas profundas por flotação, desprendendo as partículas de sujeira sem esforço. O seu maior destaque é a segurança: por respeitar a integridade das superfícies, ele limpa profundamente sem risco de manchas, desbotamentos ou corrosão, tornando-o o produto curinga ideal tanto para a estética automotiva quanto para o uso doméstico.",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-multi-eco-apc-1-5lt-861.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "motor-shine-500ml",
+    "nome": "MOTOR SHINE 500ML",
+    "sub": "Motor Shine da Protelim é um verniz protetor automotivo de alta performance",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 55.9,
+    "descricao": "Motor Shine da Protelim é um verniz protetor automotivo de alta performance desenvolvido especificamente para proteger, renovar e dar brilho a todas as superfícies do cofre do motor, chassis e caixas de roda. Formulado com aditivos avançados e proteção de SiO₂ (sílica), ele cria uma película protetora durável que resiste a altíssimas temperaturas sem degradar,Seu grande diferencial no mercado é a sua composição não inflamável. Isso garante total segurança na aplicação dentro do cofre do motor, eliminando qualquer risco de combustão acidental ou acendimento de chamas quando o veículo entrar em funcionamento.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-motor-shine-500ml-864.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "massa-de-polir-max-1kg",
+    "nome": "MASSA DE POLIR MAX 1KG",
+    "sub": "O termo Massa de Polir Max refere-se à Massa de Polir Max Nº 2 da Protelim,",
+    "categoria": "Polimento",
+    "marca": "Protelim",
+    "volume": "1kg",
+    "preco": 59.9,
+    "descricao": "O termo Massa de Polir Max refere-se à Massa de Polir Max Nº 2 da Protelim, uma massa de corte e acabamento premium desenvolvida com tecnologia moderna à base de água e totalmente livre de ceras ou silicones. Ela foi projetada para remover defeitos severos na pintura, garantindo um processo limpo e seguro para oficinas de repintura e centros de detalhamento automotivo.",
+    "specs": [
+      "Categoria: Polimento"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-massa-de-polir-max-1kg-868.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "leather-cleaner-500ml",
+    "nome": "LEATHER CLEANER 500ML",
+    "sub": "O Leather Cleaner da Protelim é um limpador de couro premium desenvolvido e",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 29.9,
+    "descricao": "O Leather Cleaner da Protelim é um limpador de couro premium desenvolvido especificamente para a higienização profunda e segura de superfícies revestidas de couro natural ou sintético. Formulado com tensoativos biodegradáveis de última geração e pH neutro",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-leather-cleaner-500ml-876.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "leather-500ml",
+    "nome": "LEATHER 500ML",
+    "sub": "É um renovador e condicionador premium desenvolvido com matérias-primas nob",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "500ml",
+    "preco": 39.9,
+    "descricao": "É um renovador e condicionador premium desenvolvido com matérias-primas nobres para devolver a umidade natural, a elasticidade e a maciez original do couro (seja ele natural ou sintético).",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-leather-500ml-880.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "iron-out-descontaminante-ferroso-500ml",
+    "nome": "IRON OUT DESCONTAMINANTE FERROSO 500ML",
+    "sub": "O Iron Out da Protelim é um descontaminante ferroso de alta tecnologia dese",
+    "categoria": "Descontaminação",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 39.9,
+    "descricao": "O Iron Out da Protelim é um descontaminante ferroso de alta tecnologia desenvolvido especificamente para remover resíduos metálicos oxidados, partículas de freio incrustadas e fuligens ferrosas de superfícies automotivas. Seu grande charme químico é o indicador de reação: o líquido, originalmente incolor ou levemente amarelado, muda de cor e fica roxo ao entrar em contato com o ferro oxidado. Essa mudança visual mostra que a contaminação está sendo dissolvida e transformada em componentes solúveis em água, facilitando a remoção sem a necessidade de esfregar agressivamente.",
+    "specs": [
+      "Categoria: Descontaminação"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-iron-out-descontaminante-ferroso-500ml-895.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "ipa-revelador-de-holograma-500ml",
+    "nome": "IPA REVELADOR DE HOLOGRAMA 500ML",
+    "sub": "O IPA da Protelim é um revelador de hologramas e preparador de superfícies ",
+    "categoria": "Polimento",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 29.9,
+    "descricao": "O IPA da Protelim é um revelador de hologramas e preparador de superfícies de alta performance. Embora seu nome venha de Isopropanol (Álcool Isopropílico), sua fórmula moderna não é álcool isopropílico puro. Ele combina o álcool com agentes limpantes especiais, com duas grandes vantagens: tem secagem rápida e é totalmente não inflamável, garantindo máxima segurança na oficina.",
+    "specs": [
+      "Categoria: Polimento"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-ipa-revelador-de-holograma-500ml-901.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "dydro-ceramic-500ml",
+    "nome": "DYDRO CERAMIC 500ML",
+    "sub": "Hydro Ceramic Pronto Uso da Protelim, um selante nano cerâmico hidrorreativ",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 29.9,
+    "descricao": "Hydro Ceramic Pronto Uso da Protelim, um selante nano cerâmico hidrorreativo de última geração. Ele atua como um finalizador pós-lavagem com base de SiO₂ (sílica), cuja principal característica é a ativação imediata pela água, sem a necessidade de esfregar ou usar flanelas para espalhar.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-dydro-ceramic-500ml-906.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "fusion-coat-100g",
+    "nome": "FUSION COAT 100G",
+    "sub": "O Fusion da Protelim (comercializado como Fusion Coat) é um coating em past",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "100G",
+    "preco": 59.9,
+    "descricao": "O Fusion da Protelim (comercializado como Fusion Coat) é um coating em pasta de última geração que combina a tradicional Carnaúba Premium com a tecnologia de polímeros sintéticos de SiO₂ (sílica). Ele foi criado para quem busca mais do que uma cera comum: entrega a profundidade estética e o toque aveludado da carnaúba aliados à durabilidade extrema e à resistência química de um selante cerâmico.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-fusion-coat-100g-911.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "fast-remove-500ml",
+    "nome": "FAST REMOVE 500ML",
+    "sub": "O Fast Remove (com ação de Removedor de Cola e Piche) da Protelim passou po",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 55.9,
+    "descricao": "O Fast Remove (com ação de Removedor de Cola e Piche) da Protelim passou por uma reformulação importante. Embora compartilhe o nome \"Fast Remove\" com o antigo restaurador de vidros, o produto focado em colas é um multifuncional de alta performance formulado à base de solventes naturais (como o D'Limoneno). Ele foi desenvolvido especificamente para derreter e desprender restos de cola de insulfilm, adesivos e etiquetas, além de ser altamente eficaz contra piche de asfalto, chicletes e marcas de caneta.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-fast-remove-500ml-916.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "deep-clean-removedor-de-chuva-acida-500ml",
+    "nome": "DEEP CLEAN REMOVEDOR DE CHUVA ÁCIDA 500ML",
+    "sub": "O Deep Clean da Protelim é um removedor de chuva ácida e restaurador de vid",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 39.9,
+    "descricao": "O Deep Clean da Protelim é um removedor de chuva ácida e restaurador de vidros de alta performance. Ele foi desenvolvido especificamente para eliminar de forma rápida as manchas d'água causadas por minerais incrustados (cloro, cálcio, magnésio), marcas de poluição e sujeiras severas que shampoos convencionais não conseguem limpar.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-deep-clean-removedor-de-chuva-acida-500ml-919.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "coat-ceramic-500ml",
+    "nome": "COAT CERAMIC 500ML",
+    "sub": "Coat Ceramic da Protelim (frequentemente identificado pela embalagem como C",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 75.9,
+    "descricao": "Coat Ceramic da Protelim (frequentemente identificado pela embalagem como Coating Ceramic Coat), um selante cerâmico líquido premium de alta performance. Desenvolvido com nanotecnologia à base de SiO₂ (sílica), ele serve para criar uma camada vítrea de proteção física sobre o verniz da pintura, entregando brilho profundo e altíssima repelência a líquidos.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-coat-ceramic-500ml-925.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "carnauba-wax-500ml",
+    "nome": "CARNAÚBA WAX 500ML",
+    "sub": "O produto na imagem é a Carnaúba Wax da Protelim, uma cera automotiva líqui",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 35.9,
+    "descricao": "O produto na imagem é a Carnaúba Wax da Protelim, uma cera automotiva líquida cremosa de alta proteção, brilho intenso e excelente acabamento para a pintura de automóveis, motos e jet-skis. Desenvolvida com Carnaúba Premium, ela atua formando uma fina película protetora contra contaminantes e ações climáticas agressivas.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-carnauba-wax-500ml-929.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "beer-wash-lava-auto-400ml",
+    "nome": "BEER WASH LAVA AUTO 400ML",
+    "sub": "Beer Wash da Protelim, um shampoo e lava-autos neutro ultra concentrado com",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "400ml",
+    "preco": 29.9,
+    "descricao": "Beer Wash da Protelim, um shampoo e lava-autos neutro ultra concentrado com uma proposta visual única: sua embalagem imita fielmente uma garrafa de cerveja long neck. Apesar do apelo visual temático e descontraído, trata-se de um produto técnico de alto rendimento e fórmula totalmente biodegradável que oferece excelente poder de limpeza sem remover ceras ou selantes já aplicados na lataria. Outro grande destaque é o seu perfume exclusivo (que não tem cheiro de cerveja, mas sim uma fragrância fina e muito elogiada)",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-beer-wash-lava-auto-400ml-937.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "prot-ativ800-1-5lt",
+    "nome": "PROT ATIV800 1,5LT",
+    "sub": "Prot Ativ 800 da Protelim (na embalagem de 1,5 litro) é um detergente desin",
+    "categoria": "Proteção",
+    "marca": "Protelim",
+    "volume": "1,5L",
+    "preco": 52.9,
+    "descricao": "Prot Ativ 800 da Protelim (na embalagem de 1,5 litro) é um detergente desincrustante ácido concentrado de alta performance, projetado especificamente para a limpeza pesada da chamada \"sujeira mineral\". Ele atua de forma implacável na remoção de barro encardido, terra avermelhada, oxidações, ferrugem e resíduos de cimento em chassis, caixas de roda, motores e rodas de alumínio de veículos de passeio, frotas e maquinários agrícolas.",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-prot-ativ800-1-5lt-942.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "reset-limpa-pneus-500ml",
+    "nome": "RESET LIMPA PNEUS 500ML",
+    "sub": "Reset Limpador de Pneus e Borrachas da Protelim, um descontaminante e limpa",
+    "categoria": "Pneus",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 29.9,
+    "descricao": "Reset Limpador de Pneus e Borrachas da Protelim, um descontaminante e limpador de alta performance desenvolvido especificamente para remover sujeiras profundas, encardidos severos e películas de produtos antigos da borracha.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-reset-limpa-pneus-500ml-945.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "magic-wash-blueberry-500ml",
+    "nome": "MAGIC WASH BLUEBERRY 500ML",
+    "sub": "Magic Wash Blueberry da Protelim, um shampoo lava-autos neutro superconcent",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 46.9,
+    "descricao": "Magic Wash Blueberry da Protelim, um shampoo lava-autos neutro superconcentrado famoso por gerar uma espuma densa e colorida na cor azul, acompanhada por uma marcante e agradável fragrância de blueberry (mirtilo)",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-magic-wash-blueberry-500ml-948.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "revitax-revitalizar-de-plasticos",
+    "nome": "REVITAX REVITALIZAR DE PLÁSTICOS",
+    "sub": "Revitax da Protelim, um renomado revitalizador e protetor de plásticos prem",
+    "categoria": "Plásticos",
+    "marca": "Protelim",
+    "volume": "",
+    "preco": 59.9,
+    "descricao": "Revitax da Protelim, um renomado revitalizador e protetor de plásticos premium. Desenvolvido com uma fórmula avançada à base de SiO₂ (sílica), ele foi projetado especificamente para renovar, nutrir e proteger superfícies plásticas externas de veículos que sofreram desgaste ou desbotamento causados pela ação do sol e do tempo.Sua tecnologia de base cerâmica garante que ele não saia facilmente na primeira chuva, diferenciando-se completamente dos renovadores antigos à base de silicone comum.",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-revitax-revitalizar-de-plasticos-955.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "star-limpa-pneus-pretinho-500ml",
+    "nome": "STAR LIMPA PNEUS PRETINHO 500ML",
+    "sub": "Limpa Pneus Star da Protelim, um revitalizador e \"pretinho\" para pneus de a",
+    "categoria": "Pneus",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 27.9,
+    "descricao": "Limpa Pneus Star da Protelim, um revitalizador e \"pretinho\" para pneus de alta performance formulado para quem busca um acabamento com brilho intenso, efeito molhado e excelente fixação.",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-star-limpa-pneus-pretinho-500ml-958.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "protect-in-revitalizador-de-plasticos-internos-500ml",
+    "nome": "PROTECT IN REVITALIZADOR DE PLÁSTICOS INTERNOS 500ML",
+    "sub": "Protect In da Protelim, um renovador e protetor de alta performance desenvo",
+    "categoria": "Plásticos",
+    "marca": "Protelim",
+    "volume": "500ml",
+    "preco": 39.9,
+    "descricao": "Protect In da Protelim, um renovador e protetor de alta performance desenvolvido especificamente para plásticos, vinis e borrachas do interior do veículo (como painéis, laterais de porta, consoles e copas de instrumentos).",
+    "specs": [
+      "Categoria: Plásticos"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-protect-in-revitalizador-de-plasticos-internos-500ml-962.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "prot-ecco-ds-air-lavanda-1lt",
+    "nome": "PROT ECCO DS AIR  LAVANDA 1LT",
+    "sub": "O produto na imagem é o Prot Ecco DS Air Lavanda da Protelim, um desinfetan",
+    "categoria": "Lavagem",
+    "marca": "Protelim",
+    "volume": "1L",
+    "preco": 27.9,
+    "descricao": "O produto na imagem é o Prot Ecco DS Air Lavanda da Protelim, um desinfetante bactericida de alto desempenho. Desenvolvido com foco na limpeza e eliminação de microrganismos, ele é altamente reconhecido no mercado por sua eficácia na higienização e eliminação de odores em aparelhos de ar-condicionado (como modelos Split e automotivos), além de superfícies em geral. [1, 2]",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-prot-ecco-ds-air-lavanda-1lt-966.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "tambor-200lts-para-shampoozeira",
+    "nome": "TAMBOR 200LTS PARA SHAMPOOZEIRA",
+    "sub": "Acessórios",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "",
+    "preco": 199.9,
+    "descricao": "TAMBOR 200LTS PARA SHAMPOOZEIRA",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-tambor-200lts-para-shampoozeira-972.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "galao-50-lts-para-shampoozeira",
+    "nome": "GALÃO 50 LTS PARA SHAMPOOZEIRA",
+    "sub": "Acessórios",
+    "categoria": "Acessórios",
+    "marca": "",
+    "volume": "",
+    "preco": 69.9,
+    "descricao": "GALÃO 50 LTS PARA SHAMPOOZEIRA",
+    "specs": [
+      "Categoria: Acessórios"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-galao-50-lts-para-shampoozeira-975.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "desengraxante-alcalino-20kg",
+    "nome": "Desengraxante Alcalino 20Kg",
+    "sub": "​É um excelente produto com alto poder desengraxante para limpeza pesada de",
+    "categoria": "Lavagem",
+    "marca": "",
+    "volume": "20Kg",
+    "preco": 69.9,
+    "descricao": "​É um excelente produto com alto poder desengraxante para limpeza pesada de motores e chassis. Diluição até 1:40. 1L, 5L, 20KG e 50KG",
+    "specs": [
+      "Categoria: Lavagem"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-desengraxante-alcalino-20kg-978.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "renobus-frota-20kg",
+    "nome": "Renobus Frota 20Kg",
+    "sub": "Foi desenvolvido especialmente para empresas de transportes para dar brilho",
+    "categoria": "Pneus",
+    "marca": "",
+    "volume": "20Kg",
+    "preco": 179.9,
+    "descricao": "Foi desenvolvido especialmente para empresas de transportes para dar brilho intenso, limpar e proteger os pneus e borrachas dos veículos. Disponível em embalagens de 500ml, 1 litro, 5 Lts e 20 KG .",
+    "specs": [
+      "Categoria: Pneus"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-renobus-frota-20kg-982.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "speed-brilho-5lts",
+    "nome": "Speed Brilho 5Lts",
+    "sub": "Tem alto brilho e repelência a água com durabilidade e resistência acima de",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "",
+    "preco": 179.9,
+    "descricao": "Tem alto brilho e repelência a água com durabilidade e resistência acima de 12 dias. Aromas: azul-uva, amarelo-tuttu frutti, transparente-tradicional sem aroma. 500ML, 1L, 5L e Aerosol",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-speed-brilho-5lts-986.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "speed-dan-20kg",
+    "nome": "Speed DAN 20Kg",
+    "sub": "Detergente automotivo com PH neutro para lavagem de veículos",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "20Kg",
+    "preco": 89.9,
+    "descricao": "Detergente automotivo com PH neutro para lavagem de veículos. Produto concentrado com diluição de até 1:40 litros., disponível nas embalagens de 500ml, 1 Lt. 5Lts, 20Kg e 50Kg",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-speed-dan-20kg-994.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "speed-wax-cera-expressa-5lts",
+    "nome": "SPEED WAX CERA EXPRESSA 5Lts",
+    "sub": "É 2 em 1 para encerar ou lavar a seco",
+    "categoria": "Proteção",
+    "marca": "",
+    "volume": "",
+    "preco": 78.9,
+    "descricao": "É 2 em 1 para encerar ou lavar a seco. É formulada com extrato de carnaúba onde proporciona alto brilho e proteção a lataria dos veículos.  5LT",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-speed-wax-cera-expressa-5lts-997.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  },
+  {
+    "id": "jet-cera-5l-speed-car",
+    "nome": "JET CERA 5L SPEED CAR",
+    "sub": "Desenvolvida para otimizar seu tempo, a Jet Cera pode ser aplicada com o ve",
+    "categoria": "Proteção",
+    "marca": "Speed Car",
+    "volume": "5L",
+    "preco": 78.9,
+    "descricao": "Desenvolvida para otimizar seu tempo, a Jet Cera pode ser aplicada com o veículo ainda molhado. Enquanto seca, você já realiza a aplicação da cera, garantindo proteção, brilho intenso e acabamento impecável, Disponível em 500ML, 1L e 5L",
+    "specs": [
+      "Categoria: Proteção"
+    ],
+    "fotos": [
+      "img/produtos/catalogo-jet-cera-5l-speed-car-1005.png"
+    ],
+    "video": "",
+    "destaque": false,
+    "visivel": true,
+    "estoque": null,
+    "estoqueMin": 5
+  }
+]

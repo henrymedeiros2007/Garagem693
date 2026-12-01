@@ -67,6 +67,21 @@
     return [p.sub, p.volume].filter(Boolean).join(' • ');
   }
 
+  function installImageFallbacks(root) {
+    var scope = root || document;
+    Array.prototype.forEach.call(scope.querySelectorAll('img[data-product-image]'), function (img) {
+      if (img.dataset.fallbackBound === '1') return;
+      img.dataset.fallbackBound = '1';
+      img.addEventListener('error', function () {
+        if (img.dataset.fallbackApplied === '1') return;
+        img.dataset.fallbackApplied = '1';
+        img.src = 'img/logo.png';
+        img.classList.add('image-fallback');
+        img.alt = 'Imagem do produto indisponível';
+      });
+    });
+  }
+
   function rich(texto) {
     return String(texto || '').split(/\n\s*\n/).map(function (bloco) {
       var html = '';
@@ -178,7 +193,7 @@
         '<div class="sec-head row rv"><div><span class="eyebrow">Mais procurados</span><h2>Destaques da casa.</h2></div>' +
           '<div class="arrows"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Próximo">→</button></div></div>' +
         '<div class="rail" id="rail">' + carrossel.map(function (p) {
-          return '<article class="fc rv"><a class="fimg" href="#/p/' + encodeURIComponent(p.id) + '"><img src="' + esc(p.recorte) + '" alt="' + esc(p.nome) + '" loading="lazy"></a>' +
+          return '<article class="fc rv"><a class="fimg" href="#/p/' + encodeURIComponent(p.id) + '"><img data-product-image src="' + esc(p.recorte) + '" alt="' + esc(p.nome) + '" loading="lazy" decoding="async"></a>' +
             '<span class="cat">' + esc(p.categoria) + '</span><a href="#/p/' + encodeURIComponent(p.id) + '"><h3>' + esc(p.nome) + '</h3></a>' +
             '<span class="sub">' + esc(subtitulo(p)) + '</span><div class="foot">' + priceHtml(p) +
             '<button class="addbtn" data-add="' + esc(p.id) + '" aria-label="Adicionar ' + esc(p.nome) + ' ao carrinho">' + ICON.cart + '</button></div></article>';
@@ -213,6 +228,7 @@
       a.onclick = function (e) { e.preventDefault(); document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' }); };
     });
     renderGrid();
+    installImageFallbacks(app);
     initFx();
   }
 
@@ -267,7 +283,7 @@
       return '<article class="card">' +
         '<a class="photo" href="#/p/' + encodeURIComponent(p.id) + '">' +
           (pr.badge ? '<span class="flag">' + esc(pr.badge) + '</span>' : '') +
-          '<img src="' + esc(p.fotos[0]) + '" alt="' + esc(p.nome) + '" loading="lazy"></a>' +
+          '<img data-product-image src="' + esc(p.fotos[0]) + '" alt="' + esc(p.nome) + '" loading="lazy" decoding="async"></a>' +
         '<div class="info">' +
           '<span class="cat">' + esc(p.categoria) + '</span>' +
           '<a href="#/p/' + encodeURIComponent(p.id) + '"><h3>' + esc(p.nome) + '</h3></a>' +
@@ -277,6 +293,7 @@
           '</div>' +
         '</div></article>';
     }).join('') || '<p class="msg">Nenhum produto encontrado.</p>';
+    installImageFallbacks(document.getElementById('grid'));
 
     Array.prototype.forEach.call(document.querySelectorAll('[data-add]'), function (b) {
       b.onclick = function () { addToCart(b.dataset.add, 1); };
@@ -285,14 +302,50 @@
     var pager = document.getElementById('pager');
     pager.innerHTML = '';
     if (paginas > 1) {
-      for (var i = 1; i <= paginas; i++) {
-        pager.innerHTML += '<button class="' + (i === ui.page ? 'on' : '') + '" data-pg="' + i + '">' + i + '</button>';
+      var botoes = [];
+      function addPage(n) {
+        if (botoes.indexOf(n) === -1) botoes.push(n);
       }
-      if (ui.page < paginas) pager.innerHTML += '<button data-pg="' + (ui.page + 1) + '" aria-label="Próxima página">→</button>';
+
+      // As quatro primeiras páginas permanecem sempre visíveis e acessíveis.
+      for (var first = 1; first <= Math.min(4, paginas); first++) addPage(first);
+
+      if (paginas > 4) {
+        if (ui.page > 4 && ui.page < paginas) {
+          botoes.push('...');
+          addPage(ui.page);
+          if (ui.page < paginas - 1) botoes.push('...');
+          addPage(paginas);
+        } else if (ui.page === paginas) {
+          botoes.push('...');
+          addPage(paginas);
+        } else {
+          botoes.push('...');
+          addPage(paginas);
+        }
+      }
+
+      pager.innerHTML =
+        '<span class="pager-status">Página ' + ui.page + ' de ' + paginas + '</span>' +
+        '<button class="pager-nav" data-pg="' + (ui.page - 1) + '" aria-label="Página anterior"' + (ui.page === 1 ? ' disabled' : '') + '>‹</button>' +
+        botoes.map(function (n) {
+          if (n === '...') return '<span class="pager-dots" aria-hidden="true">…</span>';
+          return '<button class="' + (n === ui.page ? 'on' : '') + '" data-pg="' + n + '" aria-label="Página ' + n + '"' + (n === ui.page ? ' aria-current="page"' : '') + '>' + n + '</button>';
+        }).join('') +
+        '<button class="pager-nav" data-pg="' + (ui.page + 1) + '" aria-label="Próxima página"' + (ui.page === paginas ? ' disabled' : '') + '>›</button>';
+
       Array.prototype.forEach.call(pager.querySelectorAll('[data-pg]'), function (b) {
-        b.onclick = function () { ui.page = +b.dataset.pg; renderGrid(); document.getElementById('catalogo').scrollIntoView(); };
+        b.onclick = function () {
+          var destino = Number(b.dataset.pg);
+          if (b.disabled || !destino || destino < 1 || destino > paginas) return;
+          ui.page = destino;
+          renderGrid();
+          var catalogo = document.getElementById('catalogo');
+          if (catalogo) catalogo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        };
       });
     }
+
   }
 
   /* ---------- Página do produto ---------- */
@@ -317,9 +370,9 @@
       '<div class="wrap">' +
         '<nav class="crumbs"><a href="#/">Catálogo</a> / ' + esc(p.nome) + '</nav>' +
         '<div class="detail">' +
-          '<div class="gallery"><div class="main"><img id="mainImg" src="' + esc(fotos[0]) + '" alt="' + esc(p.nome) + '"></div>' +
+          '<div class="gallery"><div class="main"><img data-product-image id="mainImg" src="' + esc(fotos[0]) + '" alt="' + esc(p.nome) + '"></div>' +
             (fotos.length > 1 ? '<div class="thumbs">' + fotos.map(function (f, i) {
-              return '<img class="' + (i === 0 ? 'on' : '') + '" src="' + esc(f) + '" alt="Foto ' + (i + 1) + '">';
+              return '<img data-product-image class="' + (i === 0 ? 'on' : '') + '" src="' + esc(f) + '" alt="Foto ' + (i + 1) + '" loading="lazy">';
             }).join('') + '</div>' : '') +
             embed(p.video) +
           '</div>' +
@@ -342,6 +395,7 @@
         '</div>' +
       '</div>';
 
+    installImageFallbacks(app);
     Array.prototype.forEach.call(document.querySelectorAll('.thumbs img'), function (t) {
       t.onclick = function () {
         document.getElementById('mainImg').src = t.src;
@@ -372,7 +426,7 @@
       '<div class="wrap">' + cab + '<div class="cart-grid"><div>' +
         '<div class="cart-head"><h2>Seu carrinho</h2><span>' + linhas.length + ' produto' + (linhas.length > 1 ? 's' : '') + '</span></div>' +
         linhas.map(function (l) {
-          return '<div class="item"><img src="' + esc(l.p.fotos[0]) + '" alt="">' +
+          return '<div class="item"><img data-product-image src="' + esc(l.p.fotos[0]) + '" alt="" loading="lazy">' +
             '<div><b>' + esc(l.p.nome) + '</b><div class="sub">' + esc(subtitulo(l.p)) + '</div>' +
               '<button class="link" data-rm="' + esc(l.p.id) + '">Remover</button></div>' +
             '<div class="stepper"><button data-m="' + esc(l.p.id) + '" aria-label="Diminuir">−</button><span>' + l.q + '</span><button data-pl="' + esc(l.p.id) + '" aria-label="Aumentar">+</button></div>' +
@@ -396,6 +450,8 @@
         '<a class="btn green block" id="finish" target="_blank" rel="noopener" style="margin-top:22px">Finalizar pelo WhatsApp ↗</a>' +
         '<p class="fine" style="margin:14px 0 0">Você será direcionado ao WhatsApp com a lista de produtos e o total do pedido.<br><br>Nenhum pagamento é feito nesta etapa.</p>' +
       '</aside></div></div>';
+
+    installImageFallbacks(app);
 
     function atualizaLink() {
       var msg = 'Olá!' + (ui.nome ? ' Meu nome é ' + ui.nome + '.' : '') + ' Gostaria de fazer este pedido:\n' +

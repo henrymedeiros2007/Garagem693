@@ -253,21 +253,6 @@ window.G = (function () {
     ready: function () { return demo || !!auth; },
     isFirebase: function () { return useFirebase; },
     importSeed: importSeed,
-    // Adiciona ao Firestore apenas produtos do catálogo JSON que ainda não existem.
-    // Não sobrescreve produtos já cadastrados nem altera estoque/preços existentes.
-    syncMissingSeed: function () {
-      var b = backend();
-      return b.list('produtos').then(function (rows) {
-        var ids = {};
-        rows.forEach(function (p) { ids[p.id] = true; });
-        var missing = (state.seedList || []).filter(function (p) { return !ids[p.id]; });
-        return Promise.all(missing.map(function (p) {
-          var item = Object.assign({}, p);
-          delete item.id;
-          return b.set('produtos', p.id, item);
-        })).then(function () { return { added: missing.length, existing: rows.length }; });
-      });
-    },
     saveProduto: function (p) {
       var data = Object.assign({}, p);
       var id = data.id;

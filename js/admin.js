@@ -158,9 +158,7 @@
 
     shell('produtos', 'Produtos e estoque',
       '<div class="head"><div><h1>Produtos e estoque</h1><p>Organize seu catálogo, ajuste valores e acompanhe as quantidades.</p></div>' +
-        '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
-          '<button class="btn" id="sync-seed" type="button">Adicionar novos produtos do catálogo</button>' +
-          '<a class="btn" href="#novo">+ Adicionar produto</a></div></div>' +
+        '<a class="btn" href="#novo">+ Adicionar produto</a></div>' +
       (!G.state.seeded && !G.demo ? '<div class="msg" style="margin-bottom:22px"><b>Catálogo ainda não importado.</b> Os produtos abaixo vêm do arquivo inicial. Para poder editá-los, ' +
         '<button class="btn" id="imp" style="margin-left:8px;padding:8px 14px">Importar catálogo inicial</button></div>' : '') +
       '<div class="stats">' +
@@ -177,22 +175,6 @@
     if ($('#imp')) {
       $('#imp').onclick = function () {
         G.importSeed().then(function () { return G.reload(); }).then(function () { toast('Catálogo importado'); renderProdutos(); }).catch(falha);
-      };
-    }
-    if ($('#sync-seed')) {
-      $('#sync-seed').onclick = function () {
-        var btn = $('#sync-seed');
-        btn.disabled = true;
-        btn.textContent = 'Verificando catálogo...';
-        G.syncMissingSeed().then(function (r) {
-          return G.reload().then(function () { return r; });
-        }).then(function (r) {
-          toast(r.added ? (r.added + ' novos produtos adicionados') : 'Catálogo já estava atualizado');
-          renderProdutos();
-        }).catch(falha).finally(function () {
-          var current = $('#sync-seed');
-          if (current) { current.disabled = false; current.textContent = 'Adicionar novos produtos do catálogo'; }
-        });
       };
     }
     $('#fq').oninput = function (e) { filtros.q = e.target.value; linhas(); };

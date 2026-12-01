@@ -1,0 +1,22 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Lista de administradores (e-mails em minúsculas).
+    // Para adicionar o seu sogro: acrescente o e-mail dele aqui e publique as regras.
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email in [
+          'henrymedeiros285@gmail.com '
+          // , 'sandrorosa693@gmail.com'
+        ];
+    }
+
+    // Qualquer visitante lê o catálogo; somente administradores escrevem.
+    match /produtos/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /promos/{id}   { allow read: if true; allow write: if isAdmin(); }
+    match /config/{id}   { allow read: if true; allow write: if isAdmin(); }
+  }
+}
+

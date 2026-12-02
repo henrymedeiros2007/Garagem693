@@ -11,7 +11,7 @@ GARAGEM 693 - NOVAS FUNCIONALIDADES
 - No painel administrativo há a opção "Kits e combos".
 - Escolha produtos existentes. Selecione o mesmo produto mais de uma vez para aumentar sua quantidade; remova pelo X.
 - Defina desconto percentual entre 0% e 90% e marque se deseja publicar.
-- O kit aparece no catálogo em uma seção própria sem foto, com componentes, preço original e preço final.
+- O kit aparece no catálogo em uma seção própria. A foto de capa é obtida automaticamente da imagem do primeiro produto do kit; se não houver imagem, usa o logotipo da loja.
 - O estoque disponível do kit é calculado com base nas quantidades dos componentes.
 - No carrinho e na mensagem do WhatsApp o kit aparece com seus componentes e valor final.
 
@@ -22,3 +22,7 @@ O site não baixa estoque nem reserva itens automaticamente quando um pedido é 
 
 VALIDAÇÃO
 Os arquivos JavaScript foram verificados com node --check. Faça teste local e de produção antes de substituir o site publicado.
+
+ATUALIZAÇÃO DE KITS
+- Kits em rascunho agora exibem o botão Publicar no painel administrativo.
+- O botão de adicionar kit ao carrinho foi corrigido e atualiza o contador/carrinho.

@@ -522,11 +522,29 @@
       '<div id="kit-items" class="chips"></div><label class="field">Desconto (%) *<input id="kit-discount" type="number" min="0" max="90" step="0.5" value="10" required></label>'+
       '<div class="switch"><div><b>Disponibilizar na loja</b><small>Desative para manter o kit como rascunho</small></div><input id="kit-active" type="checkbox" checked></div><button class="btn">Salvar kit</button></div></form>'+
       '<h2 style="margin:24px 0 14px">Kits cadastrados</h2>'+
-      (kits.map(function(k){var subtotal=(k.itens||[]).reduce(function(t,i){var p=find(i.produtoId);return t+(p?Number(p.preco||0)*Number(i.qtd||1):0);},0);return '<div class="promo"><div><b>'+esc(k.nome)+'</b><br><small>'+(k.itens||[]).length+' produto(s) • '+Number(k.desconto||0)+'% OFF • '+brl(subtotal*(1-Number(k.desconto||0)/100))+'</small></div><div class="acts"><span class="pill '+(k.ativo?'ativa':'rascunho')+'">'+(k.ativo?'Publicado':'Rascunho')+'</span><button type="button" data-kit-del="'+esc(k.id)+'">Excluir</button></div></div>';}).join('')||'<p class="msg">Nenhum kit cadastrado.</p>'));
+      (kits.map(function(k){
+        var subtotal=(k.itens||[]).reduce(function(t,i){var p=find(i.produtoId);return t+(p?Number(G.preco(p).atual||0)*Number(i.qtd||1):0);},0);
+        var status=k.ativo===true;
+        return '<div class="promo"><div><b>'+esc(k.nome)+'</b><br><small>'+(k.itens||[]).length+' produto(s) • '+Number(k.desconto||0)+'% OFF • '+brl(subtotal*(1-Number(k.desconto||0)/100))+'</small></div><div class="acts"><span class="pill '+(status?'ativa':'rascunho')+'">'+(status?'Publicado':'Rascunho')+'</span>'+(status?'':'<button type="button" data-kit-publish="'+esc(k.id)+'">Publicar</button>')+'<button type="button" data-kit-del="'+esc(k.id)+'">Excluir</button></div></div>';
+      }).join('')||'<p class="msg">Nenhum kit cadastrado.</p>'));;
     var selected=[];
     function paint(){ $('#kit-items').innerHTML=selected.map(function(i){var p=find(i.produtoId);return p?'<span>'+esc(p.nome)+' × '+i.qtd+' <button type="button" data-kit-rm="'+esc(i.produtoId)+'">×</button></span>':'';}).join('');$$('[data-kit-rm]').forEach(function(b){b.onclick=function(){selected=selected.filter(function(i){return i.produtoId!==b.dataset.kitRm;});paint();};}); }
     $('#kit-product').onchange=function(e){var id=e.target.value;if(!id)return;var found=selected.filter(function(i){return i.produtoId===id;})[0];if(found)found.qtd++;else selected.push({produtoId:id,qtd:1});e.target.value='';paint();};
     $('#kitf').onsubmit=function(e){e.preventDefault();var nome=$('#kit-name').value.trim(),desconto=Number($('#kit-discount').value);if(!selected.length){alert('Adicione ao menos um produto.');return;}if(!(desconto>=0&&desconto<=90)){alert('Informe desconto entre 0 e 90%.');return;}var indisponivel=selected.some(function(i){var p=find(i.produtoId);return !p||p.visivel===false;});if(indisponivel){alert('Todos os produtos do kit precisam estar visíveis.');return;}G.saveKit({nome:nome,itens:selected,desconto:desconto,ativo:$('#kit-active').checked}).then(function(){return G.reload();}).then(function(){toast('Kit salvo');renderKits();}).catch(falha);};
+    $$('[data-kit-publish]').forEach(function(b){
+      b.onclick=function(){
+        var k=kits.filter(function(x){return x.id===b.dataset.kitPublish;})[0];
+        if(!k)return;
+        if(!(k.itens||[]).length){alert('Este kit não possui produtos.');return;}
+        var indisponivel=(k.itens||[]).some(function(i){var p=find(i.produtoId);return !p||p.visivel===false;});
+        if(indisponivel){alert('Não é possível publicar: há produtos ocultos ou inexistentes no kit.');return;}
+        if(!confirm('Publicar o kit "'+k.nome+'" na loja?'))return;
+        G.saveKit({id:k.id,nome:k.nome,itens:k.itens,desconto:Number(k.desconto||0),ativo:true})
+          .then(function(){return G.reload();})
+          .then(function(){toast('Kit publicado na loja');renderKits();})
+          .catch(falha);
+      };
+    });
     $$('[data-kit-del]').forEach(function(b){b.onclick=function(){if(confirm('Excluir este kit?'))G.delKit(b.dataset.kitDel).then(function(){return G.reload();}).then(renderKits).catch(falha);};});
   }
 

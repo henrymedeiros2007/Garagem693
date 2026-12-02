@@ -36,9 +36,75 @@
   }
 
   function findKit(id) { return (G.state.kits || []).filter(function (k) { return k.id === id; })[0]; }
+  function produtoFoto(p) {
+    return p ? ((Array.isArray(p.fotos) && p.fotos[0]) || p.foto || p.imagem || 'img/logo.png') : 'img/logo.png';
+  }
+
+  function kitFotosHtml(k, classe) {
+    var itens = (k && k.itens || []).map(function(item) {
+      var p = find(item.produtoId);
+      if (!p) return '';
+      return '<div class="kit-thumb" title="' + esc(p.nome) + '"><img src="' + esc(produtoFoto(p)) + '" alt="' + esc(p.nome) + '" loading="lazy"><span>' + esc(p.nome) + '</span></div>';
+    }).filter(Boolean).join('');
+    return '<div class="' + (classe || 'kit-photo-grid') + '">' + itens + '</div>';
+  }
+
+  function kitImage(k) {
+    var first = k && (k.itens || []).length ? find(k.itens[0].produtoId) : null;
+    return produtoFoto(first);
+  }
+
+  function showKitDetails(id) {
+    var k = findKit(id);
+    if (!k || !k.ativo) return;
+    var original = 0;
+    var rows = (k.itens || []).map(function (item) {
+      var p = find(item.produtoId);
+      if (!p) return '';
+      var qtd = Math.max(1, Number(item.qtd) || 1);
+      var price = Number(G.preco(p).atual || 0);
+      original += price * qtd;
+      var photo = (Array.isArray(p.fotos) && p.fotos[0]) || p.foto || p.imagem || 'img/logo.png';
+      return '<div class="kit-detail-item"><img src="' + esc(photo) + '" alt="' + esc(p.nome) + '">' +
+        '<div class="kit-detail-info"><b>' + esc(p.nome) + '</b><span>' + qtd + ' unidade(s) • ' + brl(price) + ' cada</span></div>' +
+        '<strong>' + brl(price * qtd) + '</strong></div>';
+    }).filter(Boolean).join('');
+    var modal = document.getElementById('kitDetailModal');
+    if (modal) modal.remove();
+    modal = document.createElement('div');
+    modal.id = 'kitDetailModal';
+    modal.className = 'kit-detail-backdrop';
+    modal.innerHTML = '<section class="kit-detail-modal" role="dialog" aria-modal="true" aria-labelledby="kitDetailTitle">' +
+      '<button type="button" class="kit-detail-close" aria-label="Fechar">×</button>' +
+      '<span class="eyebrow">KIT ESPECIAL</span><h2 id="kitDetailTitle">' + esc(k.nome) + '</h2>' +
+      '<p class="kit-detail-intro">Confira todos os produtos que fazem parte deste kit.</p>' +
+      '<div class="kit-detail-list">' + rows + '</div>' +
+      '<div class="kit-detail-summary"><span>Valor dos produtos</span><s>' + brl(original) + '</s>' +
+      '<span>Desconto do kit</span><b>' + Number(k.desconto || 0) + '%</b>' +
+      '<span>Preço do kit</span><strong>' + brl(kitPrice(k)) + '</strong></div>' +
+      '<button type="button" class="btn kit-detail-add" data-modal-add-kit="' + esc(k.id) + '">Adicionar kit ao carrinho</button>' +
+      '</section>';
+    document.body.appendChild(modal);
+    function close() { modal.remove(); document.removeEventListener('keydown', onKey); }
+    function onKey(e) { if (e.key === 'Escape') close(); }
+    modal.querySelector('.kit-detail-close').addEventListener('click', close);
+    modal.addEventListener('click', function(e) { if (e.target === modal) close(); });
+    document.addEventListener('keydown', onKey);
+    modal.querySelector('[data-modal-add-kit]').addEventListener('click', function() {
+      addKit(k.id);
+      close();
+    });
+  }
   function kitPrice(k) { return (k.itens || []).reduce(function (t, i) { var p = find(i.produtoId); return t + (p ? Number(G.preco(p).atual || 0) * Number(i.qtd || 1) : 0); }, 0) * (1 - Number(k.desconto || 0) / 100); }
   function kitStock(k) { var max = Infinity; (k.itens || []).forEach(function(i){var p=find(i.produtoId); if(!p || G.situacao(p)==='esgotado'){max=0;return;} if(p.estoque != null) max=Math.min(max,Math.floor(p.estoque/Math.max(1,Number(i.qtd||1))));}); return max; }
-  function addKit(id) { var k=findKit(id); if(!k || kitStock(k)<=0) return; var key='kit_'+id; cart[key]=Math.min(kitStock(k),(cart[key]||0)+1); saveCart(); toast('Kit adicionado ao carrinho'); }
+  function addKit(id) {
+    var k=findKit(id);
+    if(!k || k.ativo !== true || kitStock(k)<=0) { toast('Este kit está indisponível no momento'); return; }
+    var key='kit_'+id;
+    cart[key]=Math.min(kitStock(k),(Number(cart[key])||0)+1);
+    saveCart();
+    toast('Kit adicionado ao carrinho');
+  }
 
   function saveCart() {
     try { localStorage.setItem('g693cart', JSON.stringify(cart)); } catch (e) { /* sem armazenamento */ }
@@ -299,9 +365,32 @@
         b.onclick = function () { ui.page = +b.dataset.pg; renderGrid(); document.getElementById('catalogo').scrollIntoView(); };
       });
     }
-    var ks=(G.state.kits||[]).filter(function(k){return k.ativo && kitStock(k)>0 && (k.itens||[]).length;});
+    var ks=(G.state.kits||[]).filter(function(k){return k.ativo === true && kitStock(k)>0 && (k.itens||[]).length;});
     var kh=document.getElementById('kits-store');
-    if(kh){kh.innerHTML=ks.length?'<h2>Kits e combos</h2><p class="lead">Combinações especiais com desconto.</p><div class="kit-cards">'+ks.map(function(k){var original=(k.itens||[]).reduce(function(t,i){var p=find(i.produtoId);return t+(p?Number(G.preco(p).atual||0)*Number(i.qtd||1):0);},0);return '<article class="kit-card"><span class="flag">'+Number(k.desconto||0)+'% OFF</span><h3>'+esc(k.nome)+'</h3><p>'+ (k.itens||[]).map(function(i){var p=find(i.produtoId);return p?esc(i.qtd+'× '+p.nome):'';}).filter(Boolean).join(' · ')+'</p><div class="kit-price"><s>'+brl(original)+'</s><b>'+brl(kitPrice(k))+'</b></div><button class="btn" data-add-kit="'+esc(k.id)+'">Adicionar kit ao carrinho</button></article>';}).join('')+'</div>':'';$$('[data-add-kit]').forEach(function(b){b.onclick=function(){addKit(b.dataset.addKit);};});}
+    if(kh){
+      kh.innerHTML=ks.length
+        ? '<h2>Kits e combos</h2><p class="lead">Combinações especiais com desconto.</p><div class="kit-cards">'+ks.map(function(k){
+            var original=(k.itens||[]).reduce(function(t,i){var p=find(i.produtoId);return t+(p?Number(G.preco(p).atual||0)*Number(i.qtd||1):0);},0);
+            return '<article class="kit-card" data-view-kit="'+esc(k.id)+'" tabindex="0" role="button" aria-label="Ver detalhes do kit '+esc(k.nome)+'">'+kitFotosHtml(k,'kit-photo-grid')+'<span class="flag">'+Number(k.desconto||0)+'% OFF</span><h3>'+esc(k.nome)+'</h3><p>'+ (k.itens||[]).map(function(i){var p=find(i.produtoId);return p?esc(i.qtd+'× '+p.nome):'';}).filter(Boolean).join(' · ')+'</p><div class="kit-price"><s>'+brl(original)+'</s><b>'+brl(kitPrice(k))+'</b></div><button type="button" class="btn" data-add-kit="'+esc(k.id)+'">Adicionar kit ao carrinho</button></article>';
+          }).join('')+'</div>'
+        : '';
+      Array.prototype.forEach.call(kh.querySelectorAll('[data-view-kit]'),function(card){
+        card.addEventListener('click',function(e){
+          if(e.target.closest('[data-add-kit]')) return;
+          showKitDetails(card.getAttribute('data-view-kit'));
+        });
+        card.addEventListener('keydown',function(e){
+          if((e.key==='Enter'||e.key===' ') && e.target===card){e.preventDefault();showKitDetails(card.getAttribute('data-view-kit'));}
+        });
+      });
+      Array.prototype.forEach.call(kh.querySelectorAll('[data-add-kit]'),function(b){
+        b.addEventListener('click',function(e){
+          e.preventDefault();
+          e.stopPropagation();
+          addKit(b.getAttribute('data-add-kit'));
+        });
+      });
+    }
   }
 
   /* ---------- Página do produto ---------- */
@@ -381,7 +470,7 @@
       '<div class="wrap">' + cab + '<div class="cart-grid"><div>' +
         '<div class="cart-head"><h2>Seu carrinho</h2><span>' + linhas.length + ' produto' + (linhas.length > 1 ? 's' : '') + '</span></div>' +
         linhas.map(function (l) {
-          return '<div class="item"><img src="' + esc(l.p ? l.p.fotos[0] : 'img/logo.png') + '" alt="">' +
+          return '<div class="item">' + (l.kit ? kitFotosHtml(l.kit,'cart-kit-photos') : '<img src="' + esc(produtoFoto(l.p)) + '" alt="">') +
             '<div><b>' + esc(l.nome) + '</b><div class="sub">' + (l.kit ? esc((l.kit.itens||[]).map(function(i){var p=find(i.produtoId);return p?i.qtd+'× '+p.nome:'';}).filter(Boolean).join(' · ')) : esc(subtitulo(l.p))) + '</div>' +
               '<button class="link" data-rm="' + esc(l.id) + '">Remover</button></div>' +
             '<div class="stepper"><button data-m="' + esc(l.id) + '" aria-label="Diminuir">−</button><span>' + l.q + '</span><button data-pl="' + esc(l.id) + '" aria-label="Aumentar">+</button></div>' +

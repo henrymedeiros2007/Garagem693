@@ -35,6 +35,11 @@
     return G.state.produtos.filter(function (p) { return p.id === id; })[0];
   }
 
+  function findKit(id) { return (G.state.kits || []).filter(function (k) { return k.id === id; })[0]; }
+  function kitPrice(k) { return (k.itens || []).reduce(function (t, i) { var p = find(i.produtoId); return t + (p ? Number(G.preco(p).atual || 0) * Number(i.qtd || 1) : 0); }, 0) * (1 - Number(k.desconto || 0) / 100); }
+  function kitStock(k) { var max = Infinity; (k.itens || []).forEach(function(i){var p=find(i.produtoId); if(!p || G.situacao(p)==='esgotado'){max=0;return;} if(p.estoque != null) max=Math.min(max,Math.floor(p.estoque/Math.max(1,Number(i.qtd||1))));}); return max; }
+  function addKit(id) { var k=findKit(id); if(!k || kitStock(k)<=0) return; var key='kit_'+id; cart[key]=Math.min(kitStock(k),(cart[key]||0)+1); saveCart(); toast('Kit adicionado ao carrinho'); }
+
   function saveCart() {
     try { localStorage.setItem('g693cart', JSON.stringify(cart)); } catch (e) { /* sem armazenamento */ }
     var n = Object.keys(cart).reduce(function (a, k) { return a + cart[k]; }, 0);
@@ -188,7 +193,7 @@
         '<span class="eyebrow">Encontre o seu próximo favorito</span>' +
         '<h2>Produtos para cada detalhe.</h2>' +
         '<p class="lead">Do básico bem-feito à proteção profissional.</p>' +
-        '<div class="chips">' + [''].concat(cats).map(function (c) {
+        '<div class="chips">' + [''].concat(cats).concat((G.state.categorias || []).filter(function(c){return c.ativa !== false;}).map(function(c){return c.nome;}).filter(function(c){return cats.indexOf(c)===-1;})).map(function (c) {
           return '<button class="chip' + (ui.cat === c ? ' on' : '') + '" data-cat="' + esc(c) + '">' + esc(c || 'Todos os produtos') + '</button>';
         }).join('') + '</div>' +
         '<div class="listhead"><span id="count"></span>' +
@@ -197,6 +202,7 @@
             '<option value="menor">Menor preço</option><option value="maior">Maior preço</option>' +
           '</select></label></div>' +
         '<div class="grid" id="grid"></div><div class="pager" id="pager"></div>' +
+        '<section class="kits-store" id="kits-store"></section>' +
       '</section>' +
 
       '<section class="cta"><div class="cta-in">' +
@@ -212,8 +218,8 @@
     Array.prototype.forEach.call(document.querySelectorAll('[data-scroll]'), function (a) {
       a.onclick = function (e) { e.preventDefault(); document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' }); };
     });
-    renderGrid();
     initFx();
+    renderGrid();
   }
 
   /* ---------- Efeitos da tela inicial ---------- */
@@ -267,7 +273,7 @@
       return '<article class="card">' +
         '<a class="photo" href="#/p/' + encodeURIComponent(p.id) + '">' +
           (pr.badge ? '<span class="flag">' + esc(pr.badge) + '</span>' : '') +
-          '<img src="' + esc(p.fotos[0]) + '" alt="' + esc(p.nome) + '" loading="lazy"></a>' +
+          '<img src="' + esc((Array.isArray(p.fotos) && p.fotos[0]) || p.foto || p.imagem || 'img/categorias/geral.svg') + '" alt="' + esc(p.nome) + '" loading="lazy"></a>' +
         '<div class="info">' +
           '<span class="cat">' + esc(p.categoria) + '</span>' +
           '<a href="#/p/' + encodeURIComponent(p.id) + '"><h3>' + esc(p.nome) + '</h3></a>' +
@@ -293,6 +299,9 @@
         b.onclick = function () { ui.page = +b.dataset.pg; renderGrid(); document.getElementById('catalogo').scrollIntoView(); };
       });
     }
+    var ks=(G.state.kits||[]).filter(function(k){return k.ativo && kitStock(k)>0 && (k.itens||[]).length;});
+    var kh=document.getElementById('kits-store');
+    if(kh){kh.innerHTML=ks.length?'<h2>Kits e combos</h2><p class="lead">Combinações especiais com desconto.</p><div class="kit-cards">'+ks.map(function(k){var original=(k.itens||[]).reduce(function(t,i){var p=find(i.produtoId);return t+(p?Number(G.preco(p).atual||0)*Number(i.qtd||1):0);},0);return '<article class="kit-card"><span class="flag">'+Number(k.desconto||0)+'% OFF</span><h3>'+esc(k.nome)+'</h3><p>'+ (k.itens||[]).map(function(i){var p=find(i.produtoId);return p?esc(i.qtd+'× '+p.nome):'';}).filter(Boolean).join(' · ')+'</p><div class="kit-price"><s>'+brl(original)+'</s><b>'+brl(kitPrice(k))+'</b></div><button class="btn" data-add-kit="'+esc(k.id)+'">Adicionar kit ao carrinho</button></article>';}).join('')+'</div>':'';$$('[data-add-kit]').forEach(function(b){b.onclick=function(){addKit(b.dataset.addKit);};});}
   }
 
   /* ---------- Página do produto ---------- */
@@ -353,8 +362,8 @@
 
   /* ---------- Carrinho ---------- */
   function renderCarrinho() {
-    var linhas = Object.keys(cart).map(function (id) { return { p: find(id), q: cart[id] }; })
-      .filter(function (l) { return l.p && l.p.visivel !== false; });
+    var linhas = Object.keys(cart).map(function (id) { if(id.indexOf('kit_')===0){var k=findKit(id.slice(4));return {kit:k,id:id,q:cart[id],preco:k?kitPrice(k):0,nome:k?k.nome:'Kit'};}var p=find(id);return {p:p,id:id,q:cart[id],preco:p?(G.preco(p).atual||0):0,nome:p?p.nome:''}; })
+      .filter(function (l) { return (l.p && l.p.visivel !== false) || (l.kit && l.kit.ativo); });
 
     var cab = '<nav class="crumbs"><a href="#/">Catálogo</a> / Carrinho</nav>' +
       '<h1 class="page-title">Falta pouco para dar aquele trato.</h1>' +
@@ -366,17 +375,17 @@
     }
 
     var itens = linhas.reduce(function (a, l) { return a + l.q; }, 0);
-    var total = linhas.reduce(function (a, l) { return a + (G.preco(l.p).atual || 0) * l.q; }, 0);
+    var total = linhas.reduce(function (a, l) { return a + l.preco * l.q; }, 0);
 
     app.innerHTML =
       '<div class="wrap">' + cab + '<div class="cart-grid"><div>' +
         '<div class="cart-head"><h2>Seu carrinho</h2><span>' + linhas.length + ' produto' + (linhas.length > 1 ? 's' : '') + '</span></div>' +
         linhas.map(function (l) {
-          return '<div class="item"><img src="' + esc(l.p.fotos[0]) + '" alt="">' +
-            '<div><b>' + esc(l.p.nome) + '</b><div class="sub">' + esc(subtitulo(l.p)) + '</div>' +
-              '<button class="link" data-rm="' + esc(l.p.id) + '">Remover</button></div>' +
-            '<div class="stepper"><button data-m="' + esc(l.p.id) + '" aria-label="Diminuir">−</button><span>' + l.q + '</span><button data-pl="' + esc(l.p.id) + '" aria-label="Aumentar">+</button></div>' +
-            '<div class="tot">' + brl((G.preco(l.p).atual || 0) * l.q) + '</div></div>';
+          return '<div class="item"><img src="' + esc(l.p ? l.p.fotos[0] : 'img/logo.png') + '" alt="">' +
+            '<div><b>' + esc(l.nome) + '</b><div class="sub">' + (l.kit ? esc((l.kit.itens||[]).map(function(i){var p=find(i.produtoId);return p?i.qtd+'× '+p.nome:'';}).filter(Boolean).join(' · ')) : esc(subtitulo(l.p))) + '</div>' +
+              '<button class="link" data-rm="' + esc(l.id) + '">Remover</button></div>' +
+            '<div class="stepper"><button data-m="' + esc(l.id) + '" aria-label="Diminuir">−</button><span>' + l.q + '</span><button data-pl="' + esc(l.id) + '" aria-label="Aumentar">+</button></div>' +
+            '<div class="tot">' + brl(l.preco * l.q) + '</div></div>';
         }).join('') +
         '<a href="#/" style="display:inline-flex;gap:8px;margin-top:20px;font-weight:600">← Continuar comprando</a>' +
         '<div class="note"><b>Compra simples, do seu jeito.</b><span>Seu pedido será enviado como mensagem. Não é necessário fazer login.</span></div>' +
@@ -399,7 +408,7 @@
 
     function atualizaLink() {
       var msg = 'Olá!' + (ui.nome ? ' Meu nome é ' + ui.nome + '.' : '') + ' Gostaria de fazer este pedido:\n' +
-        linhas.map(function (l) { return '• ' + l.q + 'x ' + l.p.nome + (l.p.volume ? ' (' + l.p.volume + ')' : '') + ' — ' + brl((G.preco(l.p).atual || 0) * l.q); }).join('\n') +
+        linhas.map(function (l) { return l.kit ? '• '+l.q+'x KIT '+l.kit.nome+' ('+(l.kit.itens||[]).map(function(i){var p=find(i.produtoId);return p?i.qtd+'x '+p.nome:'';}).filter(Boolean).join(', ')+') — '+brl(l.preco*l.q) : '• ' + l.q + 'x ' + l.p.nome + (l.p.volume ? ' (' + l.p.volume + ')' : '') + ' — ' + brl(l.preco * l.q); }).join('\n') +
         '\nTotal: ' + brl(total) + '\nPrefiro: ' + (ui.entrega === 'retirar' ? 'retirar na loja' : 'combinar entrega');
       document.getElementById('finish').href = G.wa(msg);
     }
@@ -428,9 +437,7 @@
     });
     Array.prototype.forEach.call(document.querySelectorAll('[data-pl]'), function (b) {
       b.onclick = function () {
-        var p = find(b.dataset.pl);
-        var max = p.estoque != null ? p.estoque : 99;
-        cart[p.id] = Math.min(max, cart[p.id] + 1);
+        var id=b.dataset.pl;if(id.indexOf('kit_')===0){var k=findKit(id.slice(4));cart[id]=Math.min(kitStock(k),cart[id]+1);}else{var p = find(id);var max = p.estoque != null ? p.estoque : 99;cart[p.id] = Math.min(max, cart[p.id] + 1);}
         saveCart(); renderCarrinho();
       };
     });

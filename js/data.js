@@ -17,6 +17,8 @@ window.G = (function () {
   var state = {
     produtos: [],
     promos: [],
+    categorias: [],
+    kits: [],
     cfg: { whatsapp: WHATSAPP, aviso: '', endereco: '', horario: '', instagram: '', faixa: '', ocultaEsgotados: false },
     seeded: true
   };
@@ -120,11 +122,13 @@ window.G = (function () {
 
     var b = backend();
     return Promise.all([
-      b.list('produtos'), b.list('promos'), b.getDoc('config', 'loja')
+      b.list('produtos'), b.list('promos'), b.getDoc('config', 'loja'), b.list('categorias'), b.list('kits')
     ]).then(function (r) {
       state.seeded = r[0].length > 0;
       state.produtos = state.seeded ? r[0] : seed;
       state.promos = r[1];
+      state.categorias = r[3] || [];
+      state.kits = r[4] || [];
       completa(state.produtos);
       if (r[2]) Object.assign(state.cfg, r[2]);
       state.cfg.whatsapp = WHATSAPP;
@@ -267,6 +271,10 @@ window.G = (function () {
       return id ? backend().set('promos', id, data) : backend().add('promos', data);
     },
     delPromo: function (id) { return backend().del('promos', id); },
+    saveCategoria: function (c) { var data = Object.assign({}, c); var id = data.id; delete data.id; return id ? backend().set('categorias', id, data) : backend().add('categorias', data); },
+    delCategoria: function (id) { return backend().del('categorias', id); },
+    saveKit: function (k) { var data = Object.assign({}, k); var id = data.id; delete data.id; return id ? backend().set('kits', id, data) : backend().add('kits', data); },
+    delKit: function (id) { return backend().del('kits', id); },
     saveCfg: function (c) {
       var data = Object.assign({}, c);
       delete data.whatsapp;

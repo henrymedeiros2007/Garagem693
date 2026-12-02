@@ -74,3 +74,11 @@ Depois de publicar, em **Authentication → Settings → Domínios autorizados**
 - Fotos novas ficam no próprio banco (reduzidas a 900 px, até 5 por produto) para funcionar no plano gratuito. Vídeo: link do YouTube ou arquivo .mp4 hospedado em outro lugar.
 - O pedido é finalizado pelo WhatsApp; não há pagamento online.
 - O estoque não é baixado automaticamente nas vendas (ajuste pelo painel).
+
+## 8. Categorias adicionais e kits
+
+- No painel administrativo, use **Categorias** para cadastrar filtros adicionais. Elas aparecem como botões depois das categorias atuais no catálogo; não possuem imagens nem criam cartões na seção ilustrada de categorias.
+- Em **Kits e combos**, selecione produtos existentes, ajuste a quantidade clicando novamente no produto, informe um desconto percentual de 0% a 90% e escolha se o kit será publicado.
+- O preço do kit é calculado com base nos preços atuais dos componentes e no desconto configurado. A disponibilidade é limitada pelo estoque disponível dos componentes.
+- Para habilitar gravação e leitura no Firebase, publique também as regras atualizadas do arquivo `firestore.rules`, que incluem as coleções `categorias` e `kits`.
+- O pedido enviado pelo WhatsApp identifica o kit, lista seus componentes e mostra o total com desconto. A confirmação final de estoque e a baixa de estoque continuam sendo feitas no atendimento; esta versão não reserva nem baixa estoque automaticamente.

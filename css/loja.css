@@ -275,7 +275,8 @@ svg.i { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-widt
 .fc .price s { color: #8d8c85; }
 
 /* revelar ao rolar */
-.rv { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+/* Conteúdo permanece visível mesmo se a animação/observador falhar. */
+.rv { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
 .rv.in { opacity: 1; transform: none; }
 .rv.d1 { transition-delay: .1s; } .rv.d2 { transition-delay: .2s; } .rv.d3 { transition-delay: .3s; }
 
@@ -357,3 +358,17 @@ button, a, input, select, textarea, .chip, .pager button, .addbtn {
     text-align: center;
   }
 }
+
+/* Kits promocionais sem imagem, integrados ao catálogo */
+.kits-store { margin-top: 44px; }
+.kits-store h2 { font-size: 1.7rem; margin-bottom: 6px; }
+.kit-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+.kit-card { position:relative; background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px; display:flex; flex-direction:column; gap:12px; min-width:0; }
+.kit-card h3 { font-size:1.15rem; padding-right:55px; }
+.kit-card p { color:var(--muted); font-size:.82rem; line-height:1.5; min-height:2.8em; }
+.kit-card .flag { position:absolute; top:16px; right:16px; background:var(--gold); padding:5px 8px; border-radius:4px; font-size:.72rem; font-weight:700; }
+.kit-price { display:flex; flex-direction:column; gap:2px; margin-top:auto; }
+.kit-price s { color:var(--muted); font-size:.82rem; }
+.kit-price b { font-size:1.5rem; }
+.kit-card .btn { width:100%; margin-top:4px; }
+@media (max-width:640px) { .kit-cards { grid-template-columns:1fr; } .kit-card { padding:18px; } }

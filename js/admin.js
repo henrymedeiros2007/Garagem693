@@ -136,6 +136,8 @@
         '<div><h6>GERENCIAMENTO</h6><nav>' +
           '<a href="#produtos" class="' + (ativo === 'produtos' ? 'on' : '') + '">' + ICON.box + 'Produtos e estoque</a>' +
           '<a href="#promos" class="' + (ativo === 'promos' ? 'on' : '') + '">' + ICON.tag + 'Promoções</a>' +
+          '<a href="#categorias" class="' + (ativo === 'categorias' ? 'on' : '') + '">' + ICON.tag + 'Categorias</a>' +
+          '<a href="#kits" class="' + (ativo === 'kits' ? 'on' : '') + '">' + ICON.box + 'Kits e combos</a>' +
           '<a href="#config" class="' + (ativo === 'config' ? 'on' : '') + '">' + ICON.gear + 'Configurações</a>' +
         '</nav></div>' +
         '<div class="tip">Sua vitrine, sempre à mão.<a href="index.html" target="_blank">Visualizar loja ↗</a></div>' +
@@ -227,6 +229,7 @@
     form = JSON.parse(JSON.stringify(x));
     var cats = [];
     G.state.produtos.forEach(function (q) { if (q.categoria && cats.indexOf(q.categoria) === -1) cats.push(q.categoria); });
+    (G.state.categorias || []).forEach(function (q) { if (q.ativa !== false && q.nome && cats.indexOf(q.nome) === -1) cats.push(q.nome); });
 
     shell('produtos', p ? 'Editar produto' : 'Adicionar produto',
       '<a class="back" href="#produtos">← Produtos e estoque</a>' +
@@ -373,6 +376,7 @@
     var ativas = G.state.promos.filter(function (x) { return G.statusPromo(x) === 'Ativa'; }).length;
     var cats = [];
     G.state.produtos.forEach(function (p) { if (p.categoria && cats.indexOf(p.categoria) === -1) cats.push(p.categoria); });
+    (G.state.categorias || []).forEach(function (p) { if (p.ativa !== false && p.nome && cats.indexOf(p.nome) === -1) cats.push(p.nome); });
     cats.sort();
 
     shell('promos', 'Promoções',
@@ -492,6 +496,40 @@
     };
   }
 
+
+  /* ---------- categorias personalizadas (somente filtros, sem imagens) ---------- */
+  function renderCategorias() {
+    var cats = G.state.categorias || [];
+    shell('categorias', 'Categorias',
+      '<div class="head"><div><h1>Categorias adicionais</h1><p>As categorias cadastradas aqui aparecem como botões de filtro depois das oito categorias atuais. Não usam imagens.</p></div></div>' +
+      '<form id="catf" class="card" style="max-width:680px"><h2>Adicionar categoria</h2><div class="stack" style="margin-top:16px"><label class="field">Nome da categoria *<input id="cat-name" required maxlength="40" placeholder="Ex.: Estética interna"></label><button class="btn">Cadastrar categoria</button></div></form>' +
+      '<h2 style="margin:24px 0 14px">Categorias cadastradas</h2>' +
+      (cats.map(function(c){return '<div class="promo"><div><b>'+esc(c.nome)+'</b><br><small>Filtro adicional sem imagem</small></div><div class="acts"><button type="button" data-cat-edit="'+esc(c.id)+'">Renomear</button><button type="button" data-cat-del="'+esc(c.id)+'">Excluir</button></div></div>';}).join('') || '<p class="msg">Nenhuma categoria adicional cadastrada.</p>'));
+    $('#catf').onsubmit = function(e){e.preventDefault();var nome=$('#cat-name').value.trim();if(!nome)return;if(G.state.produtos.some(function(p){return (p.categoria||'').toLowerCase()===nome.toLowerCase();})||cats.some(function(c){return c.nome.toLowerCase()===nome.toLowerCase();})){alert('Essa categoria já existe no catálogo.');return;}G.saveCategoria({nome:nome,ativa:true}).then(function(){return G.reload();}).then(renderCategorias).catch(falha);};
+    $$('[data-cat-del]').forEach(function(b){b.onclick=function(){var c=cats.filter(function(x){return x.id===b.dataset.catDel;})[0];if(!c)return;if(G.state.produtos.some(function(p){return p.categoria===c.nome;})){alert('Existem produtos nesta categoria. Altere a categoria dos produtos antes de excluir.');return;}if(confirm('Excluir a categoria '+c.nome+'?'))G.delCategoria(c.id).then(function(){return G.reload();}).then(renderCategorias).catch(falha);};});
+    $$('[data-cat-edit]').forEach(function(b){b.onclick=function(){var c=cats.filter(function(x){return x.id===b.dataset.catEdit;})[0];var nome=prompt('Novo nome da categoria:',c.nome);if(!nome||!nome.trim())return;nome=nome.trim();G.saveCategoria({id:c.id,nome:nome,ativa:true}).then(function(){return G.reload();}).then(renderCategorias).catch(falha);};});
+  }
+
+  /* ---------- kits ---------- */
+  function renderKits() {
+    var kits=G.state.kits||[];
+    var options=G.state.produtos.slice().sort(function(a,b){return a.nome.localeCompare(b.nome);});
+    shell('kits','Kits e combos',
+      '<div class="head"><div><h1>Montagem de kits</h1><p>Selecione produtos existentes e defina um desconto percentual. O kit usa o estoque dos componentes.</p></div></div>'+
+      '<form id="kitf" class="card" style="max-width:760px"><h2>Novo kit</h2><div class="stack" style="margin-top:16px">'+
+      '<label class="field">Nome do kit *<input id="kit-name" required maxlength="90" placeholder="Ex.: Kit Lavagem Completa"></label>'+
+      '<label class="field">Produtos do kit *<select id="kit-product"><option value="">Selecione um produto...</option>'+options.map(function(p){return '<option value="'+esc(p.id)+'">'+esc(p.nome+(p.volume?' • '+p.volume:''))+'</option>';}).join('')+'</select></label>'+
+      '<div id="kit-items" class="chips"></div><label class="field">Desconto (%) *<input id="kit-discount" type="number" min="0" max="90" step="0.5" value="10" required></label>'+
+      '<div class="switch"><div><b>Disponibilizar na loja</b><small>Desative para manter o kit como rascunho</small></div><input id="kit-active" type="checkbox" checked></div><button class="btn">Salvar kit</button></div></form>'+
+      '<h2 style="margin:24px 0 14px">Kits cadastrados</h2>'+
+      (kits.map(function(k){var subtotal=(k.itens||[]).reduce(function(t,i){var p=find(i.produtoId);return t+(p?Number(p.preco||0)*Number(i.qtd||1):0);},0);return '<div class="promo"><div><b>'+esc(k.nome)+'</b><br><small>'+(k.itens||[]).length+' produto(s) • '+Number(k.desconto||0)+'% OFF • '+brl(subtotal*(1-Number(k.desconto||0)/100))+'</small></div><div class="acts"><span class="pill '+(k.ativo?'ativa':'rascunho')+'">'+(k.ativo?'Publicado':'Rascunho')+'</span><button type="button" data-kit-del="'+esc(k.id)+'">Excluir</button></div></div>';}).join('')||'<p class="msg">Nenhum kit cadastrado.</p>'));
+    var selected=[];
+    function paint(){ $('#kit-items').innerHTML=selected.map(function(i){var p=find(i.produtoId);return p?'<span>'+esc(p.nome)+' × '+i.qtd+' <button type="button" data-kit-rm="'+esc(i.produtoId)+'">×</button></span>':'';}).join('');$$('[data-kit-rm]').forEach(function(b){b.onclick=function(){selected=selected.filter(function(i){return i.produtoId!==b.dataset.kitRm;});paint();};}); }
+    $('#kit-product').onchange=function(e){var id=e.target.value;if(!id)return;var found=selected.filter(function(i){return i.produtoId===id;})[0];if(found)found.qtd++;else selected.push({produtoId:id,qtd:1});e.target.value='';paint();};
+    $('#kitf').onsubmit=function(e){e.preventDefault();var nome=$('#kit-name').value.trim(),desconto=Number($('#kit-discount').value);if(!selected.length){alert('Adicione ao menos um produto.');return;}if(!(desconto>=0&&desconto<=90)){alert('Informe desconto entre 0 e 90%.');return;}var indisponivel=selected.some(function(i){var p=find(i.produtoId);return !p||p.visivel===false;});if(indisponivel){alert('Todos os produtos do kit precisam estar visíveis.');return;}G.saveKit({nome:nome,itens:selected,desconto:desconto,ativo:$('#kit-active').checked}).then(function(){return G.reload();}).then(function(){toast('Kit salvo');renderKits();}).catch(falha);};
+    $$('[data-kit-del]').forEach(function(b){b.onclick=function(){if(confirm('Excluir este kit?'))G.delKit(b.dataset.kitDel).then(function(){return G.reload();}).then(renderKits).catch(falha);};});
+  }
+
   /* ---------- configurações ---------- */
   function renderConfig() {
     var c = G.state.cfg;
@@ -527,7 +565,7 @@
       G.auth.reset(user.email).then(function () { toast('E-mail enviado para ' + user.email); }).catch(falha);
     };
     $('#g-bk').onclick = function () {
-      var blob = new Blob([JSON.stringify({ produtos: G.state.produtos, promos: G.state.promos, config: G.state.cfg }, null, 2)], { type: 'application/json' });
+      var blob = new Blob([JSON.stringify({ produtos: G.state.produtos, promos: G.state.promos, categorias: G.state.categorias, kits: G.state.kits, config: G.state.cfg }, null, 2)], { type: 'application/json' });
       var a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
       a.download = 'backup-garagem693-' + G.today() + '.json';
@@ -544,6 +582,8 @@
     if (h[0] === 'novo') renderForm(null);
     else if (h[0] === 'produto') renderForm(decodeURIComponent(h[1] || ''));
     else if (h[0] === 'promos') renderPromos(h[1] || null);
+    else if (h[0] === 'categorias') renderCategorias();
+    else if (h[0] === 'kits') renderKits();
     else if (h[0] === 'config') renderConfig();
     else renderProdutos();
   }

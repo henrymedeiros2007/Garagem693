@@ -1,0 +1,24 @@
+GARAGEM 693 - NOVAS FUNCIONALIDADES
+
+1) Categorias adicionais
+- No painel administrativo há uma nova opção "Categorias".
+- Cadastre, renomeie ou exclua categorias extras.
+- As oito categorias existentes permanecem; as novas aparecem depois delas como botões de filtro no catálogo.
+- Categorias extras não têm imagem e não aparecem na grade ilustrada de categorias.
+- Para atribuir produtos a uma categoria extra, use o campo Categoria ao cadastrar/editar o produto.
+
+2) Kits e combos
+- No painel administrativo há a opção "Kits e combos".
+- Escolha produtos existentes. Selecione o mesmo produto mais de uma vez para aumentar sua quantidade; remova pelo X.
+- Defina desconto percentual entre 0% e 90% e marque se deseja publicar.
+- O kit aparece no catálogo em uma seção própria sem foto, com componentes, preço original e preço final.
+- O estoque disponível do kit é calculado com base nas quantidades dos componentes.
+- No carrinho e na mensagem do WhatsApp o kit aparece com seus componentes e valor final.
+
+ATENÇÃO - FIREBASE
+Antes de usar em produção, abra Firebase Console > Firestore Database > Regras, substitua as regras atuais pelo conteúdo do arquivo firestore.rules deste pacote e clique em Publicar. Isso habilita leitura pública e escrita administrativa nas coleções categorias e kits. Confira se o e-mail do administrador na função isAdmin() é o correto para sua conta.
+
+O site não baixa estoque nem reserva itens automaticamente quando um pedido é enviado pelo WhatsApp. A disponibilidade é verificada na loja; a confirmação e eventual baixa devem ocorrer no atendimento.
+
+VALIDAÇÃO
+Os arquivos JavaScript foram verificados com node --check. Faça teste local e de produção antes de substituir o site publicado.

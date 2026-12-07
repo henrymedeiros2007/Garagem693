@@ -239,7 +239,7 @@
       '<section class="cats"><div class="wrap">' +
         '<div class="sec-head rv"><span class="eyebrow">Navegue por categoria</span><h2>Tudo para cada etapa.</h2></div>' +
         '<div class="cat-grid">' + catTiles.map(function (t, i) {
-          return '<button class="tile rv" style="--i:' + (i % 4) + '" data-tile="' + esc(t.nome) + '">' +
+          return '<button class="tile rv d' + (i % 4) + '" data-tile="' + esc(t.nome) + '">' +
             '<img src="' + esc(t.img) + '" alt="" loading="lazy">' +
             '<span class="tn">' + esc(t.nome) + '</span><span class="tc">' + t.n + ' produto' + (t.n > 1 ? 's' : '') + ' →</span></button>';
         }).join('') + '</div>' +
@@ -313,27 +313,15 @@
 
     var calmo = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // revelar ao rolar (categorias aparecem aos poucos)
+    // revelar ao rolar
     var alvos = document.querySelectorAll('.rv');
-    var observavel = !calmo && 'IntersectionObserver' in window;
-    if (!observavel) {
-      // sem suporte (ou "reduzir movimento"): tudo fica visível, sem efeito
+    if (calmo || !('IntersectionObserver' in window)) {
       Array.prototype.forEach.call(alvos, function (e) { e.classList.add('in'); });
     } else {
-      // só esconde o conteúdo quando o efeito está realmente ativo
-      document.documentElement.classList.add('js-reveal');
       var io = new IntersectionObserver(function (es) {
         es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
       }, { threshold: 0.12 });
       Array.prototype.forEach.call(alvos, function (e) { io.observe(e); });
-
-      // segurança: se algo visível na tela continuar escondido, mostra
-      setTimeout(function () {
-        Array.prototype.forEach.call(document.querySelectorAll('.rv:not(.in)'), function (e) {
-          var r = e.getBoundingClientRect();
-          if (r.top < window.innerHeight && r.bottom > 0) e.classList.add('in');
-        });
-      }, 2500);
     }
   }
 

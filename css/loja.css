@@ -81,8 +81,28 @@ svg.i { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-widt
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; transition: box-shadow .18s, transform .18s; }
 .card:hover { box-shadow: 0 12px 28px #0001; transform: translateY(-2px); }
-.card .photo { position: relative; aspect-ratio: 1/.9; display: grid; place-items: center; padding: 14px; }
-.card .photo img { width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; }
+.card .photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow: hidden;
+  background: #fff;
+}
+.card .photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
 .card .photo img.image-fallback, .gallery img.image-fallback { width: 64px; height: 64px; object-fit: contain; opacity: .65; }
 .card .flag { position: absolute; left: 12px; top: 12px; background: var(--gold); font-size: .68rem; font-weight: 700; padding: 5px 10px; border-radius: 4px; }
 .card .info { padding: 4px 18px 18px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
@@ -280,14 +300,6 @@ svg.i { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-widt
 .rv.in { opacity: 1; transform: none; }
 .rv.d1 { transition-delay: .1s; } .rv.d2 { transition-delay: .2s; } .rv.d3 { transition-delay: .3s; }
 
-/* Categorias: aparecem aos poucos ao rolar a página.
-   O estado escondido só vale quando o JavaScript ativa .js-reveal; sem JS, tudo fica visível. */
-.js-reveal .cats .rv:not(.in) { opacity: 0; }
-.js-reveal .cats .rv.in { animation: rise .7s cubic-bezier(.2,.8,.2,1) backwards; animation-delay: calc(var(--i, 0) * 90ms); }
-.tile.rv { transition: border-color .25s, transform .25s; transition-delay: 0s; }
-.tile.rv.in:hover { transform: translateY(-4px); }
-@keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
-
 @keyframes float { 0%, 100% { transform: translateY(0) rotate(-.6deg); } 50% { transform: translateY(-14px) rotate(.6deg); } }
 @keyframes pulse { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
 @keyframes sweep { 0% { left: -40%; } 55%, 100% { left: 120%; } }
@@ -425,4 +437,33 @@ button, a, input, select, textarea, .chip, .pager button, .addbtn {
   .kit-thumb img { height:105px; }
   .cart-kit-photos { width:72px; min-width:72px; }
   .cart-kit-photos .kit-thumb img { height:40px; }
+}
+
+
+/* Padronização visual das fotos: caixas iguais, imagem inteira e sem cortes */
+.card .photo,
+.gallery .main,
+.kit-thumb {
+  background-color: #fff;
+}
+.kit-thumb img {
+  width: 100%;
+  height: 125px;
+  object-fit: contain;
+  object-position: center;
+}
+.kit-detail-item img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  object-position: center;
+}
+.item > img {
+  width: 80px;
+  height: 100px;
+  object-fit: contain;
+  object-position: center;
+}
+@media (max-width: 560px) {
+  .card .photo { padding: 10px; }
 }

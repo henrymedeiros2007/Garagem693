@@ -80,7 +80,7 @@
       '<p class="kit-detail-intro">Confira todos os produtos que fazem parte deste kit.</p>' +
       '<div class="kit-detail-list">' + rows + '</div>' +
       '<div class="kit-detail-summary"><span>Valor dos produtos</span><s>' + brl(original) + '</s>' +
-      '<span>Desconto do kit</span><b>' + Number(k.desconto || 0) + '%</b>' +
+      '<span>Desconto do kit</span><b>' + kitPctTxt(k) + '%</b>' +
       '<span>Preço do kit</span><strong>' + brl(kitPrice(k)) + '</strong></div>' +
       '<button type="button" class="btn kit-detail-add" data-modal-add-kit="' + esc(k.id) + '">Adicionar kit ao carrinho</button>' +
       '</section>';
@@ -95,7 +95,18 @@
       close();
     });
   }
-  function kitPrice(k) { return (k.itens || []).reduce(function (t, i) { var p = find(i.produtoId); return t + (p ? Number(G.preco(p).atual || 0) * Number(i.qtd || 1) : 0); }, 0) * (1 - Number(k.desconto || 0) / 100); }
+  function kitOriginal(k) { return (k.itens || []).reduce(function (t, i) { var p = find(i.produtoId); return t + (p ? Number(G.preco(p).atual || 0) * Number(i.qtd || 1) : 0); }, 0); }
+  function kitPrice(k) {
+    var original = kitOriginal(k);
+    if (k.precoFixo != null && Number(k.precoFixo) > 0) return Math.min(Number(k.precoFixo), original || Number(k.precoFixo));
+    return original * (1 - Number(k.desconto || 0) / 100);
+  }
+  function kitPct(k) {
+    var original = kitOriginal(k);
+    if (k.precoFixo != null) return original > 0 ? Math.max(0, (1 - kitPrice(k) / original) * 100) : 0;
+    return Number(k.desconto || 0);
+  }
+  function kitPctTxt(k) { return (Math.round(kitPct(k) * 10) / 10).toString().replace('.', ','); }
   function kitStock(k) { var max = Infinity; (k.itens || []).forEach(function(i){var p=find(i.produtoId); if(!p || G.situacao(p)==='esgotado'){max=0;return;} if(p.estoque != null) max=Math.min(max,Math.floor(p.estoque/Math.max(1,Number(i.qtd||1))));}); return max; }
   function addKit(id) {
     var k=findKit(id);
@@ -383,7 +394,7 @@
       kh.innerHTML=ks.length
         ? '<h2>Kits e combos</h2><p class="lead">Combinações especiais com desconto.</p><div class="kit-cards">'+ks.map(function(k){
             var original=(k.itens||[]).reduce(function(t,i){var p=find(i.produtoId);return t+(p?Number(G.preco(p).atual||0)*Number(i.qtd||1):0);},0);
-            return '<article class="kit-card" data-view-kit="'+esc(k.id)+'" tabindex="0" role="button" aria-label="Ver detalhes do kit '+esc(k.nome)+'">'+kitFotosHtml(k,'kit-photo-grid')+'<span class="flag">'+Number(k.desconto||0)+'% OFF</span><h3>'+esc(k.nome)+'</h3><p>'+ (k.itens||[]).map(function(i){var p=find(i.produtoId);return p?esc(i.qtd+'× '+p.nome):'';}).filter(Boolean).join(' · ')+'</p><div class="kit-price"><s>'+brl(original)+'</s><b>'+brl(kitPrice(k))+'</b></div><button type="button" class="btn" data-add-kit="'+esc(k.id)+'">Adicionar kit ao carrinho</button></article>';
+            return '<article class="kit-card" data-view-kit="'+esc(k.id)+'" tabindex="0" role="button" aria-label="Ver detalhes do kit '+esc(k.nome)+'">'+kitFotosHtml(k,'kit-photo-grid')+''+(kitPct(k)>0?'<span class="flag">'+kitPctTxt(k)+'% OFF</span>':'')+'<h3>'+esc(k.nome)+'</h3><p>'+ (k.itens||[]).map(function(i){var p=find(i.produtoId);return p?esc(i.qtd+'× '+p.nome):'';}).filter(Boolean).join(' · ')+'</p><div class="kit-price"><s>'+brl(original)+'</s><b>'+brl(kitPrice(k))+'</b></div><button type="button" class="btn" data-add-kit="'+esc(k.id)+'">Adicionar kit ao carrinho</button></article>';
           }).join('')+'</div>'
         : '';
       Array.prototype.forEach.call(kh.querySelectorAll('[data-view-kit]'),function(card){

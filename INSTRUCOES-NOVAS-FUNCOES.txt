@@ -26,3 +26,12 @@ Os arquivos JavaScript foram verificados com node --check. Faça teste local e d
 ATUALIZAÇÃO DE KITS
 - Kits em rascunho agora exibem o botão Publicar no painel administrativo.
 - O botão de adicionar kit ao carrinho foi corrigido e atualiza o contador/carrinho.
+
+ATUALIZAÇÃO DE KITS (PESQUISA E PREÇO FIXO)
+- O campo "Produtos do kit" agora é uma pesquisa: digite parte do nome, volume ou categoria (sem diferenciar acentos), use as setas e Enter ou clique para adicionar. Produtos já no kit aparecem marcados e dá para ajustar a quantidade com - e + nos itens selecionados.
+- Novo seletor "Desconto (%)" / "Preço fixo (R$)". Em desconto, o preço final é calculado; em preço fixo, você digita o valor e o percentual de desconto é calculado automaticamente sobre a soma dos produtos.
+- Kits de preço fixo guardam o campo precoFixo. Na loja o valor do kit permanece fixo mesmo que o preço de um componente mude (nunca acima da soma dos produtos) e o % OFF exibido é recalculado.
+
+ATUALIZAÇÃO DE KITS (EDIÇÃO) E DIÁLOGOS
+- Cada kit cadastrado tem o botão Editar. Ele carrega nome, produtos, quantidades, tipo de preço (desconto ou preço fixo) e situação no formulário; salve para atualizar ou use Cancelar edição.
+- Os pop-ups do navegador (excluir, publicar, renomear categoria e avisos) foram substituídos por janelas no padrão do painel. Excluir usa botão vermelho e o foco inicial fica em Cancelar.

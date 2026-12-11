@@ -117,3 +117,39 @@ table.t { width: 100%; border-collapse: collapse; min-width: 760px; }
 
 .chips button.tg { border: 1px solid var(--line); background: #fff; border-radius: 99px; padding: 8px 14px; font-size: .82rem; }
 .chips button.tg.on { background: var(--ink); border-color: var(--ink); color: var(--gold); font-weight: 600; }
+
+/* Kits: pesquisa de produtos e resumo de preço */
+.kit-search { position: relative; }
+.kit-results { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 20; background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 10px 28px rgba(0,0,0,.14); max-height: 320px; overflow-y: auto; }
+.kit-results[hidden] { display: none; }
+.kit-opt { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 11px 14px; cursor: pointer; font-size: .88rem; font-weight: 400; border-bottom: 1px solid #f1efe9; }
+.kit-opt:last-child { border-bottom: 0; }
+.kit-opt b { font-weight: 600; }
+.kit-opt small { display: block; color: var(--muted); font-size: .74rem; margin-top: 2px; }
+.kit-opt small i { color: var(--gold-dark); font-style: normal; font-weight: 600; }
+.kit-opt em { font-style: normal; font-weight: 600; white-space: nowrap; }
+.kit-opt.on, .kit-opt:hover { background: #f6ecd2; }
+.kit-opt.off { opacity: .5; cursor: not-allowed; }
+.kit-more { padding: 12px 14px; color: var(--muted); font-size: .8rem; font-weight: 400; }
+.chips span button { font-weight: 700; padding: 0 3px; cursor: pointer; }
+.field input[readonly] { background: #f1efe9; color: var(--muted); cursor: not-allowed; }
+.kit-summary { display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; background: #f6f5f1; border-radius: 8px; padding: 14px 16px; font-size: .88rem; align-items: center; }
+.kit-summary strong { font-size: 1.15rem; color: var(--gold-dark); }
+.kit-summary em { grid-column: 1 / -1; font-style: normal; color: var(--red); font-size: .8rem; }
+.kit-summary > span:only-child { grid-column: 1 / -1; color: var(--muted); }
+
+/* Diálogos de confirmação, aviso e edição (substituem os pop-ups do navegador) */
+.dlg-back { position: fixed; inset: 0; z-index: 100; background: rgba(20, 21, 23, .55); display: grid; place-items: center; padding: 20px; animation: dlgfade .12s ease-out; }
+.dlg { background: #fff; border-radius: 12px; padding: 26px 26px 22px; width: 100%; max-width: 420px; box-shadow: 0 24px 60px rgba(0,0,0,.35); animation: dlgpop .14s ease-out; }
+.dlg h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.dlg-msg { color: #4a4b4d; font-size: .92rem; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+.dlg-in { width: 100%; margin-top: 14px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.dlg-in:focus { outline: 2px solid var(--gold); outline-offset: -1px; }
+.dlg-acts { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; flex-wrap: wrap; }
+.dlg-btn { border: 0; border-radius: 8px; padding: 11px 20px; font-weight: 600; font-size: .9rem; background: #edeae2; cursor: pointer; }
+.dlg-btn:hover { filter: brightness(.97); }
+.dlg-btn.ok { background: var(--gold); color: var(--ink); }
+.dlg-btn.danger { background: var(--red); color: #fff; }
+.dlg-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+@keyframes dlgfade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes dlgpop { from { transform: translateY(8px) scale(.98); opacity: 0; } to { transform: none; opacity: 1; } }
